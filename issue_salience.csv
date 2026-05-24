@@ -1,0 +1,201 @@
+date,state,issue,issue_category,rank_overall,rank_dem,rank_rep,rank_ind,rank_nonpartisan,n_respondents
+7/1/2024,MO,AI and data centers,Technology,22,21,23,24,22,1800
+7/1/2024,OR,AI and data centers,Technology,22,20,22,22,21,1200
+7/1/2024,PA,AI and data centers,Technology,22,20,23,21,19,1200
+7/1/2024,WA,AI and data centers,Technology,24,23,24,24,24,1500
+7/1/2024,CA,AI and data centers,Technology,23,21,23,23,22,1800
+7/1/2024,IA,AI and data centers,Technology,24,23,24,25,23,2000
+7/1/2024,TX,AI and data centers,Technology,23,21,24,23,22,1500
+7/1/2024,UT,AI and data centers,Technology,25,22,27,23,24,2000
+7/1/2024,AL,AI and data centers,Technology,24,22,26,24,23,1200
+7/1/2024,AZ,AI and data centers,Technology,23,22,25,21,24,1200
+7/1/2024,MO,Tech regulation,Technology,21,22,21,22,21,1200
+7/1/2024,OR,Tech regulation,Technology,19,19,18,20,18,1200
+7/1/2024,PA,Tech regulation,Technology,21,21,22,22,21,1200
+7/1/2024,WA,Tech regulation,Technology,19,20,18,18,19,2000
+7/1/2024,CA,Tech regulation,Technology,19,20,19,19,18,1800
+7/1/2024,IA,Tech regulation,Technology,19,20,20,19,20,1500
+7/1/2024,TX,Tech regulation,Technology,21,21,21,22,21,1500
+7/1/2024,UT,Tech regulation,Technology,21,21,20,21,21,1800
+7/1/2024,AL,Tech regulation,Technology,21,19,20,21,21,2000
+7/1/2024,AZ,Tech regulation,Technology,20,20,19,20,19,2000
+7/1/2024,MO,Climate/energy,Environment,8,10,4,8,8,1500
+7/1/2024,OR,Climate/energy,Environment,10,14,6,11,11,1200
+7/1/2024,PA,Climate/energy,Environment,8,13,4,7,7,1800
+7/1/2024,WA,Climate/energy,Environment,9,14,5,9,9,1800
+7/1/2024,CA,Climate/energy,Environment,7,11,3,6,5,2000
+7/1/2024,IA,Climate/energy,Environment,8,10,4,8,9,1200
+7/1/2024,TX,Climate/energy,Environment,8,13,4,9,9,1500
+7/1/2024,UT,Climate/energy,Environment,11,15,8,10,10,1800
+7/1/2024,AL,Climate/energy,Environment,9,13,5,9,8,2000
+7/1/2024,AZ,Climate/energy,Environment,8,13,5,6,9,1200
+7/1/2024,MO,Economy/inflation,Economy,1,1,1,2,2,1200
+7/1/2024,OR,Economy/inflation,Economy,1,1,1,2,1,1800
+7/1/2024,PA,Economy/inflation,Economy,2,1,4,1,1,1500
+7/1/2024,WA,Economy/inflation,Economy,1,1,1,1,2,1200
+7/1/2024,CA,Economy/inflation,Economy,4,2,5,4,3,1800
+7/1/2024,IA,Economy/inflation,Economy,2,2,2,3,2,2000
+7/1/2024,TX,Economy/inflation,Economy,1,1,1,1,1,2000
+7/1/2024,UT,Economy/inflation,Economy,2,1,1,1,3,1800
+7/1/2024,AL,Economy/inflation,Economy,2,2,3,3,1,1200
+7/1/2024,AZ,Economy/inflation,Economy,2,1,2,3,1,2000
+7/1/2024,MO,Immigration,Social,3,1,9,4,4,2000
+7/1/2024,OR,Immigration,Social,3,2,5,2,4,1500
+7/1/2024,PA,Immigration,Social,1,1,4,1,1,1200
+7/1/2024,WA,Immigration,Social,2,1,5,2,3,1500
+7/1/2024,CA,Immigration,Social,2,1,4,3,1,1200
+7/1/2024,IA,Immigration,Social,2,1,4,1,3,1500
+7/1/2024,TX,Immigration,Social,1,1,5,1,1,2000
+7/1/2024,UT,Immigration,Social,1,1,4,1,3,1200
+7/1/2024,AL,Immigration,Social,1,1,4,1,1,2000
+7/1/2024,AZ,Immigration,Social,3,1,6,5,3,1500
+1/1/2025,MO,AI and data centers,Technology,16,14,19,16,16,1200
+1/1/2025,OR,AI and data centers,Technology,17,16,20,18,17,1500
+1/1/2025,PA,AI and data centers,Technology,15,14,16,16,17,1200
+1/1/2025,WA,AI and data centers,Technology,14,13,16,15,14,2000
+1/1/2025,CA,AI and data centers,Technology,15,14,17,15,14,1200
+1/1/2025,IA,AI and data centers,Technology,16,14,18,16,15,1200
+1/1/2025,TX,AI and data centers,Technology,16,15,17,17,16,1500
+1/1/2025,UT,AI and data centers,Technology,16,13,18,16,17,2000
+1/1/2025,AL,AI and data centers,Technology,18,16,19,18,18,2000
+1/1/2025,AZ,AI and data centers,Technology,18,16,18,18,18,1800
+1/1/2025,MO,Tech regulation,Technology,21,21,21,23,20,1800
+1/1/2025,OR,Tech regulation,Technology,19,20,18,19,21,1800
+1/1/2025,PA,Tech regulation,Technology,21,21,22,21,22,1200
+1/1/2025,WA,Tech regulation,Technology,22,23,20,23,22,1500
+1/1/2025,CA,Tech regulation,Technology,20,21,19,21,21,1800
+1/1/2025,IA,Tech regulation,Technology,21,21,19,22,19,2000
+1/1/2025,TX,Tech regulation,Technology,22,23,22,22,21,2000
+1/1/2025,UT,Tech regulation,Technology,20,21,17,18,21,2000
+1/1/2025,AL,Tech regulation,Technology,21,22,21,20,21,1200
+1/1/2025,AZ,Tech regulation,Technology,21,21,20,22,20,1800
+1/1/2025,MO,Climate/energy,Environment,11,14,8,12,11,1500
+1/1/2025,OR,Climate/energy,Environment,10,13,5,9,9,1800
+1/1/2025,PA,Climate/energy,Environment,12,17,10,11,11,1500
+1/1/2025,WA,Climate/energy,Environment,12,15,9,12,13,1200
+1/1/2025,CA,Climate/energy,Environment,11,15,7,10,11,1800
+1/1/2025,IA,Climate/energy,Environment,11,15,6,11,13,1200
+1/1/2025,TX,Climate/energy,Environment,11,15,7,12,10,1800
+1/1/2025,UT,Climate/energy,Environment,11,14,6,11,11,1500
+1/1/2025,AL,Climate/energy,Environment,11,15,7,13,11,2000
+1/1/2025,AZ,Climate/energy,Environment,13,19,9,14,13,1500
+1/1/2025,MO,Economy/inflation,Economy,1,1,2,1,1,1800
+1/1/2025,OR,Economy/inflation,Economy,1,2,2,2,1,1500
+1/1/2025,PA,Economy/inflation,Economy,2,1,3,3,2,1500
+1/1/2025,WA,Economy/inflation,Economy,1,1,1,1,1,1800
+1/1/2025,CA,Economy/inflation,Economy,1,1,1,1,1,1200
+1/1/2025,IA,Economy/inflation,Economy,2,2,3,3,1,1500
+1/1/2025,TX,Economy/inflation,Economy,1,1,1,1,1,1200
+1/1/2025,UT,Economy/inflation,Economy,1,1,1,3,1,2000
+1/1/2025,AL,Economy/inflation,Economy,1,1,1,2,1,1800
+1/1/2025,AZ,Economy/inflation,Economy,1,1,1,1,3,1500
+1/1/2025,MO,Immigration,Social,3,1,5,4,2,1500
+1/1/2025,OR,Immigration,Social,2,1,4,2,2,2000
+1/1/2025,PA,Immigration,Social,1,1,3,2,1,1800
+1/1/2025,WA,Immigration,Social,3,1,7,5,4,2000
+1/1/2025,CA,Immigration,Social,2,1,4,1,1,1200
+1/1/2025,IA,Immigration,Social,3,1,6,3,1,1500
+1/1/2025,TX,Immigration,Social,1,1,3,1,1,1800
+1/1/2025,UT,Immigration,Social,2,1,5,2,2,1500
+1/1/2025,AL,Immigration,Social,3,2,6,5,4,1500
+1/1/2025,AZ,Immigration,Social,1,1,5,3,1,1500
+7/1/2025,MO,AI and data centers,Technology,8,6,8,7,7,1500
+7/1/2025,OR,AI and data centers,Technology,8,5,11,7,8,2000
+7/1/2025,PA,AI and data centers,Technology,7,6,9,8,6,1800
+7/1/2025,WA,AI and data centers,Technology,11,10,12,11,12,1500
+7/1/2025,CA,AI and data centers,Technology,9,8,10,9,10,2000
+7/1/2025,IA,AI and data centers,Technology,9,8,11,10,9,1200
+7/1/2025,TX,AI and data centers,Technology,10,7,12,10,10,2000
+7/1/2025,UT,AI and data centers,Technology,10,8,13,10,11,1200
+7/1/2025,AL,AI and data centers,Technology,9,8,12,9,10,2000
+7/1/2025,AZ,AI and data centers,Technology,7,4,9,5,6,1800
+7/1/2025,MO,Tech regulation,Technology,20,21,19,21,21,2000
+7/1/2025,OR,Tech regulation,Technology,21,22,21,21,21,1500
+7/1/2025,PA,Tech regulation,Technology,22,23,22,21,22,1200
+7/1/2025,WA,Tech regulation,Technology,20,23,19,21,20,1800
+7/1/2025,CA,Tech regulation,Technology,23,22,23,23,22,1500
+7/1/2025,IA,Tech regulation,Technology,21,21,20,19,20,1800
+7/1/2025,TX,Tech regulation,Technology,22,24,21,22,22,2000
+7/1/2025,UT,Tech regulation,Technology,22,23,22,21,22,1800
+7/1/2025,AL,Tech regulation,Technology,22,22,22,23,25,1200
+7/1/2025,AZ,Tech regulation,Technology,22,22,23,23,21,1500
+7/1/2025,MO,Climate/energy,Environment,14,19,9,14,13,1500
+7/1/2025,OR,Climate/energy,Environment,13,18,9,13,11,2000
+7/1/2025,PA,Climate/energy,Environment,15,20,11,13,14,2000
+7/1/2025,WA,Climate/energy,Environment,15,18,13,15,16,2000
+7/1/2025,CA,Climate/energy,Environment,17,21,13,17,17,2000
+7/1/2025,IA,Climate/energy,Environment,15,19,13,16,15,1800
+7/1/2025,TX,Climate/energy,Environment,16,18,10,15,15,1200
+7/1/2025,UT,Climate/energy,Environment,15,19,11,14,16,1800
+7/1/2025,AL,Climate/energy,Environment,14,19,11,15,15,1200
+7/1/2025,AZ,Climate/energy,Environment,14,19,9,15,14,2000
+7/1/2025,MO,Economy/inflation,Economy,1,1,1,1,1,2000
+7/1/2025,OR,Economy/inflation,Economy,1,1,1,1,1,1200
+7/1/2025,PA,Economy/inflation,Economy,1,1,1,1,1,1500
+7/1/2025,WA,Economy/inflation,Economy,2,2,2,3,1,1200
+7/1/2025,CA,Economy/inflation,Economy,1,1,1,1,1,1800
+7/1/2025,IA,Economy/inflation,Economy,2,2,4,1,4,1200
+7/1/2025,TX,Economy/inflation,Economy,1,1,1,1,1,1800
+7/1/2025,UT,Economy/inflation,Economy,1,2,2,1,2,1500
+7/1/2025,AL,Economy/inflation,Economy,3,2,4,4,5,1200
+7/1/2025,AZ,Economy/inflation,Economy,3,2,6,3,4,1500
+7/1/2025,MO,Immigration,Social,1,1,4,1,1,1500
+7/1/2025,OR,Immigration,Social,1,1,5,2,3,1500
+7/1/2025,PA,Immigration,Social,4,1,7,4,5,1800
+7/1/2025,WA,Immigration,Social,1,1,4,1,1,2000
+7/1/2025,CA,Immigration,Social,2,1,6,4,3,1200
+7/1/2025,IA,Immigration,Social,1,1,5,1,3,2000
+7/1/2025,TX,Immigration,Social,3,1,6,4,4,1500
+7/1/2025,UT,Immigration,Social,3,1,7,3,3,2000
+7/1/2025,AL,Immigration,Social,2,1,5,1,1,2000
+7/1/2025,AZ,Immigration,Social,3,1,6,4,4,2000
+1/1/2026,MO,AI and data centers,Technology,1,1,3,2,1,1800
+1/1/2026,OR,AI and data centers,Technology,2,1,5,2,3,1500
+1/1/2026,PA,AI and data centers,Technology,2,1,2,3,2,2000
+1/1/2026,WA,AI and data centers,Technology,2,1,6,1,1,1500
+1/1/2026,CA,AI and data centers,Technology,1,1,1,2,1,1500
+1/1/2026,IA,AI and data centers,Technology,1,1,3,1,2,1200
+1/1/2026,TX,AI and data centers,Technology,2,2,4,1,3,1500
+1/1/2026,UT,AI and data centers,Technology,1,1,3,1,1,1200
+1/1/2026,AL,AI and data centers,Technology,3,1,6,3,2,1200
+1/1/2026,AZ,AI and data centers,Technology,1,1,3,1,1,2000
+1/1/2026,MO,Tech regulation,Technology,23,23,22,23,22,2000
+1/1/2026,OR,Tech regulation,Technology,23,23,21,23,21,1800
+1/1/2026,PA,Tech regulation,Technology,23,23,23,23,21,2000
+1/1/2026,WA,Tech regulation,Technology,21,22,20,22,21,2000
+1/1/2026,CA,Tech regulation,Technology,21,21,21,22,24,1500
+1/1/2026,IA,Tech regulation,Technology,21,22,22,22,21,1200
+1/1/2026,TX,Tech regulation,Technology,22,23,22,22,22,1800
+1/1/2026,UT,Tech regulation,Technology,23,23,23,23,23,1200
+1/1/2026,AL,Tech regulation,Technology,22,23,22,21,22,1500
+1/1/2026,AZ,Tech regulation,Technology,22,23,21,23,20,2000
+1/1/2026,MO,Climate/energy,Environment,19,24,14,19,19,1500
+1/1/2026,OR,Climate/energy,Environment,18,22,15,17,18,1200
+1/1/2026,PA,Climate/energy,Environment,18,23,14,17,18,1200
+1/1/2026,WA,Climate/energy,Environment,17,23,13,18,19,2000
+1/1/2026,CA,Climate/energy,Environment,18,23,12,19,16,1200
+1/1/2026,IA,Climate/energy,Environment,18,23,14,17,19,2000
+1/1/2026,TX,Climate/energy,Environment,18,21,14,19,19,2000
+1/1/2026,UT,Climate/energy,Environment,18,23,14,17,17,1500
+1/1/2026,AL,Climate/energy,Environment,17,21,12,17,18,2000
+1/1/2026,AZ,Climate/energy,Environment,18,22,13,18,17,1500
+1/1/2026,MO,Economy/inflation,Economy,2,2,4,3,2,1500
+1/1/2026,OR,Economy/inflation,Economy,2,3,4,2,1,2000
+1/1/2026,PA,Economy/inflation,Economy,1,1,1,2,1,1200
+1/1/2026,WA,Economy/inflation,Economy,2,1,2,1,4,1800
+1/1/2026,CA,Economy/inflation,Economy,1,1,2,1,1,1200
+1/1/2026,IA,Economy/inflation,Economy,1,1,2,1,1,2000
+1/1/2026,TX,Economy/inflation,Economy,2,1,4,2,2,2000
+1/1/2026,UT,Economy/inflation,Economy,1,1,1,2,2,1500
+1/1/2026,AL,Economy/inflation,Economy,2,2,3,1,3,1500
+1/1/2026,AZ,Economy/inflation,Economy,1,1,3,1,3,1800
+1/1/2026,MO,Immigration,Social,2,1,6,3,2,1500
+1/1/2026,OR,Immigration,Social,4,1,8,6,5,1200
+1/1/2026,PA,Immigration,Social,2,1,5,1,2,1500
+1/1/2026,WA,Immigration,Social,4,1,7,3,4,1800
+1/1/2026,CA,Immigration,Social,1,1,4,1,2,2000
+1/1/2026,IA,Immigration,Social,3,1,7,3,5,1500
+1/1/2026,TX,Immigration,Social,2,1,6,2,3,1500
+1/1/2026,UT,Immigration,Social,2,1,5,1,1,1500
+1/1/2026,AL,Immigration,Social,3,1,7,2,3,1200
+1/1/2026,AZ,Immigration,Social,2,1,4,4,1,1800

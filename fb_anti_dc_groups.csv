@@ -1,0 +1,501 @@
+Grp_Id,group_name,established,leader,political_affiliation,state,primary_locality,members,primary_concerns_1,primary_concerns_2,primary_concerns_3,tactics_1,tactics_2,tactics_3,coalition_affiliation,leader_age_group,ai_pace_perception
+G001,Davenport Residents Against Data Centers,1/1/2024,Paul Perez,Republican,IA,Davenport,311,Property values, Power grid,,Public comment, Litigation,,,30-44,Too fast
+G002,Augusta Community Defense,1/5/2024,Susan Chen,Nonpartisan,ME,Augusta,511,Noise, Water use,,Door-to-door, Zoning appeals,,Sierra Club affiliate,45-64,Too fast
+G003,Halt West Des Moines Hyperscale,1/16/2024,Jennifer Garcia,Nonpartisan,IA,West Des Moines,24,Water use, Traffic,,Petitions, Zoning appeals,,,45-64,Too fast
+G004,Protect Cedar Rapids Alliance,2/4/2024,Heather Brown,Republican,IA,Cedar Rapids,30,Traffic, Noise,,Zoning appeals, Door-to-door,,Sierra Club affiliate,18-29,Too fast
+G005,Cass County Citizens for Smart Growth,2/11/2024,Gregory Bennett,Nonpartisan,MO,Cass County,537,Wildlife, Air quality, Property values,Direct action, Door-to-door, Media outreach,,18-29,Too fast
+G006,Grand Island Grid Defenders,2/18/2024,David Kim,Independent,NE,Grand Island,675,Air quality, Power grid,,Petitions, Public comment,,Local Sierra Club chapter,18-29,Too fast
+G007,Grant County Anti-Sprawl Network,2/22/2024,Catherine Kim,Republican,WA,Grant County,483,Water use, Noise, Power grid,Media outreach, Public comment,,Citizens Against Industrial Sprawl,45-64,Right pace
+G008,Friends of Liberty,2/25/2024,Jennifer Hernandez,Nonpartisan,MO,Liberty,894,Traffic, Noise, Power grid,Public comment, Petitions, Zoning appeals,Citizens Against Industrial Sprawl,18-29,Too fast
+G009,No Data Center Tracy,2/27/2024,Rebecca Davis,Independent,CA,Tracy,766,Noise, Water use,,Direct action, Petitions, Zoning appeals,Independent,45-64,Right pace
+G010,O'Fallon Water Protectors,3/4/2024,James Taylor,Independent,MO,O'Fallon,309,Noise, Traffic, Rural character,Litigation, Media outreach, Petitions,Independent,45-64,Too fast
+G011,Fayette Residents Against Data Centers,3/13/2024,Elizabeth Thompson,Republican,GA,Fayette,313,Noise, Water use, Rural character,Social media, Zoning appeals, Direct action,Local Sierra Club chapter,65+,Too fast
+G012,Halt Los Angeles Hyperscale,4/5/2024,Elizabeth Green,Democrat,CA,Los Angeles,1399,Power grid, Noise,,Direct action, Public comment, Social media,Data Center Watch,65+,Too fast
+G013,No Data Center Flint,4/8/2024,Margaret Walker,Independent,MI,Flint,227,Power grid, Tax abatements,,Petitions, Zoning appeals,,Data Center Watch,18-29,Too fast
+G014,Save Stockton Coalition,4/9/2024,Linda Garcia,Nonpartisan,CA,Stockton,636,Rural character, Property values,,Media outreach, Zoning appeals, Litigation,Data Center Watch,30-44,Right pace
+G015,Save Dearborn Coalition,4/14/2024,Tyrone Nguyen,Independent,MI,Dearborn,188,Wildlife, Noise,,Zoning appeals, Door-to-door, Public comment,Local Sierra Club chapter,30-44,Too fast
+G016,Safeguard Chandler,4/17/2024,Carlos Carter,Republican,AZ,Chandler,337,Wildlife, Water use, Air quality,Zoning appeals, Direct action, Public comment,Data Center Watch,45-64,Too fast
+G017,Defend Cumberland,4/21/2024,David Nguyen,Democrat,PA,Cumberland,102,Property values, Noise,,Public comment, Litigation,,,45-64,Too fast
+G018,Moses Lake Water & Power Watch,4/24/2024,Christopher Young,Nonpartisan,WA,Moses Lake,193,Tax abatements, Noise, Power grid,Social media, Direct action, Door-to-door,Independent,18-29,Too fast
+G019,Bend Land Use Coalition,5/9/2024,Gregory Davis,Republican,OR,Bend,183,Water use, Power grid, Tax abatements,Public comment, Petitions,,,45-64,Too fast
+G020,Halt Dubuque Hyperscale,5/11/2024,Diane Chen,Democrat,IA,Dubuque,625,Air quality, Traffic,,Direct action, Media outreach, Door-to-door,Data Center Watch,30-44,Too fast
+G021,Save Rockford Coalition,5/15/2024,Elizabeth Young,Republican,IL,Rockford,317,Power grid, Noise,,Direct action, Door-to-door, Media outreach,Sierra Club affiliate,45-64,Too fast
+G022,No Data Center Macon,6/6/2024,Steven Wright,Independent,GA,Macon,333,Air quality, Tax abatements, Property values,Litigation, Zoning appeals,,Citizens Against Industrial Sprawl,65+,Too fast
+G023,Atlanta Land Use Coalition,6/8/2024,Tyrone Kim,Independent,GA,Atlanta,551,Air quality, Noise,,Door-to-door, Media outreach,,Citizens Against Industrial Sprawl,30-44,Too fast
+G024,No Data Center Fishers,6/10/2024,Lucia Carter,Republican,IN,Fishers,1679,Rural character, Property values,,Media outreach, Social media, Litigation,,45-64,Right pace
+G025,Des Moines Watchdogs,6/10/2024,Paul Harris,Nonpartisan,IA,Des Moines,402,Wildlife, Tax abatements,,Public comment, Media outreach,,Local Sierra Club chapter,45-64,Too fast
+G026,Citizens Against Lancaster Server Farms,6/16/2024,Rebecca Hill,Democrat,PA,Lancaster,1686,Property values, Rural character,,Litigation, Zoning appeals,,Sierra Club affiliate,65+,Too fast
+G027,No Data Center Tacoma,6/20/2024,Eric Bennett,Nonpartisan,WA,Tacoma,791,Wildlife, Air quality, Water use,Social media, Zoning appeals, Door-to-door,Data Center Watch,45-64,Right pace
+G028,Cass County Land Use Watchdogs,7/21/2024,Carlos O'Brien,Independent,MO,Cass County,391,Air quality, Power grid,,Media outreach, Social media,,Sierra Club affiliate,30-44,Too fast
+G029,Pittsburgh Grid Defenders,8/18/2024,Margaret Patel,Republican,PA,Pittsburgh,158,Property values, Power grid, Water use,Door-to-door, Litigation,,Independent,18-29,Right pace
+G030,Stop the Lancaster Data Center,8/27/2024,Brian Carter,Nonpartisan,PA,Lancaster,742,Wildlife, Noise, Rural character,Social media, Door-to-door, Petitions,Local Sierra Club chapter,65+,Too fast
+G031,West Des Moines Neighbors United,8/28/2024,Jennifer Nguyen,Nonpartisan,IA,West Des Moines,435,Property values, Wildlife, Tax abatements,Direct action, Social media, Media outreach,Data Center Watch,65+,Too fast
+G032,Evansville Anti-Sprawl Network,9/6/2024,Karen Reilly,Nonpartisan,IN,Evansville,37,Rural character, Property values, Traffic,Petitions, Public comment, Direct action,Data Center Watch,45-64,Too fast
+G033,Keep Madison Quiet,9/19/2024,James Nelson,Independent,WI,Madison,262,Water use, Air quality, Power grid,Public comment, Petitions, Media outreach,Data Center Watch,45-64,Too fast
+G034,Defend Licking County,10/7/2024,Nancy Johnson,Independent,OH,Licking County,977,Air quality, Water use,,Public comment, Door-to-door,,Local Sierra Club chapter,65+,Right pace
+G035,Chandler Residents Against Data Centers,10/24/2024,Margaret Harris,Republican,AZ,Chandler,92,Water use, Rural character, Tax abatements,Litigation, Petitions,,Clean Grid Coalition,45-64,Too fast
+G036,St. Louis Water Protectors,10/24/2024,Devon Thompson,Republican,MO,St. Louis,203,Noise, Water use, Rural character,Door-to-door, Zoning appeals, Petitions,Clean Grid Coalition,18-29,Right pace
+G037,Channahon Quality of Life Coalition,11/11/2024,James Wright,Independent,IL,Channahon,519,Air quality, Power grid,,Social media, Direct action, Public comment,Local Sierra Club chapter,45-64,Too slowly
+G038,Lincoln Rural Preservation Group,11/21/2024,Diane Adams,Nonpartisan,NE,Lincoln,139,Power grid, Property values, Wildlife,Direct action, Zoning appeals,,,65+,Too fast
+G039,Halt Cumberland Hyperscale,11/27/2024,Carlos King,Independent,PA,Cumberland,1660,Tax abatements, Power grid, Property values,Petitions, Public comment,,Local Sierra Club chapter,30-44,Too fast
+G040,Macon Watchdogs,12/11/2024,Cynthia Kim,Nonpartisan,GA,Macon,1382,Traffic, Wildlife, Air quality,Social media, Zoning appeals, Public comment,Data Center Watch,18-29,Too fast
+G041,Lancaster Rural Preservation Group,12/27/2024,Paul Cohen,Independent,PA,Lancaster,548,Rural character, Power grid, Wildlife,Petitions, Public comment,,Independent,30-44,Too fast
+G042,Omaha Watchdogs,1/1/2025,Thomas Murphy,Republican,NE,Omaha,101,Air quality, Rural character,,Direct action, Litigation, Media outreach,Sierra Club affiliate,18-29,Right pace
+G043,Concerned Citizens of Hoffman Estates,1/4/2025,Tariq Green,Independent,IL,Hoffman Estates,2022,Wildlife, Noise, Property values,Litigation, Public comment,,Clean Grid Coalition,18-29,Too fast
+G044,Stop the Fauquier Data Center,1/4/2025,Wei Patel,Republican,VA,Fauquier,488,Water use, Tax abatements, Air quality,Petitions, Zoning appeals,,Citizens Against Industrial Sprawl,30-44,Right pace
+G045,Fort Wayne Residents Against Data Centers,1/4/2025,Anthony Jackson,Nonpartisan,IN,Fort Wayne,786,Tax abatements, Property values,,Direct action, Litigation,,Independent,18-29,Too fast
+G046,Liberty Land Use Watchdogs,1/5/2025,Steven Lewis,Independent,MO,Liberty,200,Traffic, Property values, Rural character,Media outreach, Zoning appeals,,,45-64,Right pace
+G047,Scottsdale Water Protectors,1/6/2025,Jonathan Campbell,Republican,AZ,Scottsdale,722,Rural character, Tax abatements, Wildlife,Media outreach, Direct action, Public comment,Data Center Watch,65+,Right pace
+G048,Protect Racine Alliance,1/7/2025,Joshua Allen,Independent,WI,Racine,243,Tax abatements, Rural character, Power grid,Door-to-door, Direct action, Litigation,Local Sierra Club chapter,30-44,Too fast
+G049,Santa Clara Residents Against Data Centers,1/8/2025,Heather Taylor,Independent,CA,Santa Clara,50,Tax abatements, Traffic, Property values,Direct action, Public comment, Zoning appeals,,30-44,Right pace
+G050,Temple Citizens for Smart Growth,1/8/2025,Amy White,Republican,TX,Temple,191,Air quality, Rural character, Wildlife,Petitions, Litigation,,Independent,65+,Too fast
+G051,Protect Moses Lake Alliance,1/13/2025,Lisa Foster,Independent,WA,Moses Lake,76,Wildlife, Tax abatements, Water use,Direct action, Media outreach, Door-to-door,Clean Grid Coalition,30-44,Too fast
+G052,Protect Murfreesboro Alliance,1/16/2025,Paul Roberts,Democrat,TN,Murfreesboro,174,Property values, Traffic, Air quality,Door-to-door, Litigation, Media outreach,Sierra Club affiliate,30-44,Too fast
+G053,Ann Arbor Residents Against Data Centers,1/17/2025,Michael Smith,Independent,MI,Ann Arbor,1000,Water use, Traffic, Rural character,Zoning appeals, Litigation,,Sierra Club affiliate,45-64,Too fast
+G054,Friends of The Dalles,1/17/2025,Paul Wright,Democrat,OR,The Dalles,266,Rural character, Wildlife,,Litigation, Media outreach, Social media,Independent,18-29,Too fast
+G055,Sacramento Residents Against Data Centers,1/18/2025,Matthew Roberts,Independent,CA,Sacramento,536,Air quality, Traffic,,Door-to-door, Zoning appeals,,,30-44,Too fast
+G056,Keep Knoxville Quiet,1/18/2025,Aisha Patel,Independent,TN,Knoxville,1065,Property values, Rural character, Air quality,Public comment, Door-to-door, Direct action,Citizens Against Industrial Sprawl,65+,Too fast
+G057,No Data Center Kansas City,1/19/2025,Nancy Foster,Democrat,MO,Kansas City,444,Traffic, Tax abatements,,Litigation, Petitions,,Data Center Watch,45-64,Too fast
+G058,Keep Moses Lake Quiet,1/20/2025,Nancy Foster,Nonpartisan,WA,Moses Lake,2252,Power grid, Wildlife,,Media outreach, Petitions,,Independent,45-64,Too fast
+G059,Gilbert Community Defense,1/20/2025,Heather White,Democrat,AZ,Gilbert,166,Noise, Power grid, Air quality,Door-to-door, Zoning appeals,,,65+,Too fast
+G060,Waterloo Water Protectors,1/21/2025,Amy Green,Republican,IA,Waterloo,562,Tax abatements, Water use,,Zoning appeals, Direct action, Litigation,,65+,Right pace
+G061,No Data Center Springfield,1/23/2025,Aisha Murphy,Independent,IL,Springfield,436,Noise, Air quality, Power grid,Zoning appeals, Media outreach, Litigation,Clean Grid Coalition,30-44,Too fast
+G062,Jackson Watchdogs,1/24/2025,Devon Martinez,Nonpartisan,TN,Jackson,153,Wildlife, Power grid,,Social media, Door-to-door,,,18-29,Right pace
+G063,Grand Rapids Anti-Sprawl Network,1/25/2025,Samuel Campbell,Nonpartisan,MI,Grand Rapids,1007,Power grid, Property values, Noise,Direct action, Public comment,,Clean Grid Coalition,18-29,Too fast
+G064,Citizens Against Macon Server Farms,1/28/2025,Kevin Hernandez,Nonpartisan,GA,Macon,413,Air quality, Tax abatements, Traffic,Social media, Litigation,,Local Sierra Club chapter,30-44,Too fast
+G065,Halt Fort Worth Hyperscale,1/28/2025,Eric Martinez,Republican,TX,Fort Worth,72,Traffic, Power grid, Water use,Litigation, Media outreach,,Citizens Against Industrial Sprawl,30-44,Too fast
+G066,Lansing Water Protectors,2/2/2025,Brian Murphy,Independent,MI,Lansing,127,Noise, Traffic,,Litigation, Zoning appeals,,Local Sierra Club chapter,18-29,Too fast
+G067,Keep Santa Clara Quiet,2/4/2025,Michael Baker,Democrat,CA,Santa Clara,3616,Tax abatements, Air quality, Property values,Direct action, Public comment,,,18-29,Too fast
+G068,Protect Ypsilanti Alliance,2/4/2025,Carlos Harris,Nonpartisan,MI,Ypsilanti,459,Noise, Water use,,Zoning appeals, Social media,,Citizens Against Industrial Sprawl,18-29,Right pace
+G069,Stop the Mesa Data Center,2/4/2025,Catherine Martinez,Nonpartisan,AZ,Mesa,878,Traffic, Wildlife, Water use,Social media, Media outreach, Door-to-door,Independent,45-64,Too fast
+G070,Memphis Water Protectors,2/7/2025,Kevin Allen,Independent,TN,Memphis,1563,Rural character, Property values,,Door-to-door, Litigation, Zoning appeals,Citizens Against Industrial Sprawl,30-44,Too fast
+G071,Caldwell County Land Use Watchdogs,2/9/2025,Eric Chen,Independent,NC,Caldwell County,426,Property values, Power grid,,Zoning appeals, Direct action, Public comment,,30-44,Too fast
+G072,Olive Branch Anti-Sprawl Network,2/12/2025,Donna Martin,Republican,MS,Olive Branch,1123,Property values, Traffic, Rural character,Door-to-door, Litigation,,Citizens Against Industrial Sprawl,65+,Too slowly
+G073,Stop San Antonio Data Center,2/15/2025,Heather Green,Nonpartisan,TX,San Antonio,496,Wildlife, Tax abatements,,Litigation, Direct action, Social media,Independent,45-64,Too fast
+G074,Keep Cedar Rapids Quiet,2/15/2025,Matthew Wilson,Nonpartisan,IA,Cedar Rapids,2329,Tax abatements, Water use, Noise,Direct action, Public comment,,Local Sierra Club chapter,18-29,Too fast
+G075,Halt Lincoln Hyperscale,2/16/2025,Linda Thompson,Nonpartisan,NE,Lincoln,390,Noise, Air quality, Power grid,Zoning appeals, Door-to-door, Petitions,Local Sierra Club chapter,30-44,Too fast
+G076,Channahon Citizens for Smart Growth,2/16/2025,Donna Foster,Independent,IL,Channahon,230,Wildlife, Property values, Noise,Door-to-door, Zoning appeals, Litigation,Sierra Club affiliate,65+,Too fast
+G077,Halt Newport News Hyperscale,2/16/2025,Catherine Davis,Nonpartisan,VA,Newport News,370,Power grid, Tax abatements,,Direct action, Public comment,,Clean Grid Coalition,18-29,Too slowly
+G078,Roswell Grid Defenders,2/16/2025,Paul Walker,Independent,GA,Roswell,1347,Rural character, Air quality, Traffic,Social media, Direct action,,Data Center Watch,45-64,Too fast
+G079,Licking County Quality of Life Coalition,2/17/2025,Rebecca Anderson,Nonpartisan,OH,Licking County,310,Traffic, Air quality, Tax abatements,Direct action, Media outreach,,Data Center Watch,45-64,Too fast
+G080,Port Washington Rural Preservation Group,2/17/2025,Lucia Mitchell,Nonpartisan,WI,Port Washington,867,Noise, Tax abatements, Power grid,Direct action, Litigation,,Data Center Watch,45-64,Too slowly
+G081,Clarksville Watchdogs,2/18/2025,Matthew Brown,Republican,TN,Clarksville,113,Traffic, Air quality,,Direct action, Media outreach, Social media,,65+,Too fast
+G082,Keep Charlotte Quiet,2/19/2025,Carlos Thomas,Nonpartisan,NC,Charlotte,1850,Air quality, Noise, Tax abatements,Public comment, Direct action,,Data Center Watch,30-44,Too fast
+G083,Carmel Water Protectors,2/21/2025,Priya Moore,Republican,IN,Carmel,1975,Tax abatements, Noise, Traffic,Door-to-door, Media outreach,,Data Center Watch,30-44,Right pace
+G084,Mesa Water Protectors,2/22/2025,Tariq White,Republican,AZ,Mesa,1091,Water use, Wildlife, Rural character,Social media, Door-to-door,,Sierra Club affiliate,45-64,Right pace
+G085,Save Austin Coalition,2/28/2025,Heather Walker,Independent,TX,Austin,164,Tax abatements, Traffic, Rural character,Direct action, Litigation,,Clean Grid Coalition,30-44,Too fast
+G086,Fort Wayne Citizens for Smart Growth,3/1/2025,James Thompson,Independent,IN,Fort Wayne,1634,Noise, Tax abatements, Rural character,Zoning appeals, Petitions,,Independent,65+,Too slowly
+G087,Lewiston Water Protectors,3/2/2025,Rosa Walker,Democrat,ME,Lewiston,625,Power grid, Rural character,,Media outreach, Zoning appeals, Public comment,Citizens Against Industrial Sprawl,65+,Right pace
+G088,Save Liberty Coalition,3/3/2025,Andrew Clark,Nonpartisan,MO,Liberty,449,Air quality, Wildlife,,Social media, Litigation,,Citizens Against Industrial Sprawl,65+,Too fast
+G089,St. Louis Land Use Coalition,3/3/2025,David King,Independent,MO,St. Louis,495,Rural character, Wildlife, Water use,Social media, Zoning appeals,,Independent,30-44,Too fast
+G090,Save Austin Coalition,3/4/2025,Samuel Moore,Independent,TX,Austin,271,Wildlife, Traffic, Property values,Door-to-door, Social media,,Clean Grid Coalition,30-44,Too fast
+G091,Hillsboro Watchdogs,3/6/2025,Elizabeth Sanders,Independent,OR,Hillsboro,679,Wildlife, Air quality,,Door-to-door, Zoning appeals, Petitions,Independent,18-29,Too fast
+G092,Chandler Land Use Coalition,3/11/2025,Linda Adams,Democrat,AZ,Chandler,1254,Power grid, Noise,,Direct action, Petitions, Litigation,,30-44,Right pace
+G093,Protect El Paso Alliance,3/13/2025,James Smith,Independent,TX,El Paso,473,Power grid, Traffic, Rural character,Media outreach, Litigation,,,65+,Too fast
+G094,Concerned Citizens of Spotsylvania,3/14/2025,Catherine Walker,Democrat,VA,Spotsylvania,629,Power grid, Wildlife,,Zoning appeals, Door-to-door,,Local Sierra Club chapter,65+,Too slowly
+G095,Citizens Against Columbus Server Farms,3/14/2025,Steven O'Brien,Nonpartisan,GA,Columbus,1255,Noise, Air quality,,Litigation, Media outreach,,Clean Grid Coalition,65+,Too fast
+G096,Protect Council Bluffs Alliance,3/15/2025,Lucia Wright,Republican,IA,Council Bluffs,154,Power grid, Traffic,,Litigation, Social media,,Data Center Watch,30-44,Too fast
+G097,Save Elgin Coalition,3/17/2025,Jonathan Roberts,Republican,IL,Elgin,420,Noise, Wildlife,,Zoning appeals, Social media, Media outreach,Sierra Club affiliate,30-44,Too fast
+G098,Des Moines Anti-Sprawl Network,3/17/2025,Joshua Nguyen,Republican,IA,Des Moines,432,Water use, Property values, Tax abatements,Media outreach, Direct action, Zoning appeals,Data Center Watch,45-64,Right pace
+G099,Safeguard Madison County,3/17/2025,Susan Harris,Nonpartisan,MS,Madison County,936,Tax abatements, Rural character,,Media outreach, Zoning appeals, Door-to-door,Citizens Against Industrial Sprawl,65+,Too fast
+G100,Joliet Grid Defenders,3/18/2025,Jennifer Davis,Republican,IL,Joliet,3034,Power grid, Tax abatements, Wildlife,Zoning appeals, Litigation, Direct action,,45-64,Right pace
+G101,No Data Center Reading,3/20/2025,Janet Baker,Republican,PA,Reading,809,Traffic, Air quality,,Litigation, Petitions,,,18-29,Right pace
+G102,Stop Kansas City Data Center,3/20/2025,Donna Rivera,Republican,MO,Kansas City,471,Wildlife, Traffic, Noise,Media outreach, Zoning appeals,,Independent,65+,Too fast
+G103,Keep Richmond Quiet,3/21/2025,Margaret Sanders,Republican,VA,Richmond,1398,Wildlife, Property values,,Zoning appeals, Petitions, Litigation,Data Center Watch,65+,Too fast
+G104,Defend Lockhart,3/21/2025,Sarah Perez,Nonpartisan,TX,Lockhart,144,Rural character, Noise,,Zoning appeals, Litigation,,,30-44,Right pace
+G105,Halt Auburn Hyperscale,3/23/2025,Robert Taylor,Democrat,ME,Auburn,190,Wildlife, Rural character, Property values,Social media, Media outreach,,,30-44,Right pace
+G106,Citizens Against Renton Server Farms,3/24/2025,Donna Davis,Independent,WA,Renton,179,Tax abatements, Wildlife,,Social media, Public comment, Direct action,Data Center Watch,65+,Too fast
+G107,Citizens Against Flint Server Farms,3/25/2025,Tyrone Green,Democrat,MI,Flint,1762,Traffic, Wildlife,,Direct action, Litigation, Zoning appeals,,45-64,Right pace
+G108,Nashville Anti-Sprawl Network,3/26/2025,Karen Murphy,Republican,TN,Nashville,83,Property values, Rural character,,Media outreach, Zoning appeals, Petitions,Local Sierra Club chapter,45-64,Too fast
+G109,Norfolk Water Protectors,3/27/2025,Samuel Allen,Independent,VA,Norfolk,120,Water use, Rural character, Traffic,Zoning appeals, Petitions, Door-to-door,Independent,18-29,Too fast
+G110,Citizens Against Bangor Server Farms,3/27/2025,Thomas Mitchell,Republican,ME,Bangor,279,Traffic, Power grid,,Social media, Public comment, Direct action,Citizens Against Industrial Sprawl,65+,Right pace
+G111,Save Madison County Coalition,4/1/2025,Rosa Green,Nonpartisan,MS,Madison County,1111,Traffic, Power grid, Wildlife,Direct action, Door-to-door, Social media,Data Center Watch,18-29,Right pace
+G112,Kansas City Grid Defenders,4/2/2025,Joshua White,Independent,MO,Kansas City,325,Tax abatements, Air quality,,Litigation, Direct action,,,65+,Too fast
+G113,Halt Saline Hyperscale,4/2/2025,James Green,Independent,MI,Saline,4162,Tax abatements, Traffic,,Zoning appeals, Media outreach, Petitions,Citizens Against Industrial Sprawl,30-44,Too fast
+G114,Fremont Watchdogs,4/5/2025,Mark Rivera,Nonpartisan,NE,Fremont,1064,Rural character, Air quality, Water use,Public comment, Media outreach, Litigation,Local Sierra Club chapter,18-29,Too fast
+G115,Stop the Hood County Data Center,4/6/2025,Heather Ramirez,Republican,TX,Hood County,59,Wildlife, Water use, Traffic,Media outreach, Public comment,,Independent,65+,Too fast
+G116,Eugene Residents Against Data Centers,4/7/2025,Catherine Anderson,Independent,OR,Eugene,645,Noise, Air quality,,Door-to-door, Zoning appeals, Petitions,Clean Grid Coalition,45-64,Right pace
+G117,No Data Center Cedar Rapids,4/18/2025,Priya Patel,Nonpartisan,IA,Cedar Rapids,287,Wildlife, Air quality, Noise,Petitions, Door-to-door, Social media,,45-64,Right pace
+G118,No Data Center Allentown,4/18/2025,Elizabeth Taylor,Republican,PA,Allentown,819,Water use, Tax abatements, Power grid,Media outreach, Public comment,,Local Sierra Club chapter,65+,Too fast
+G119,Keep Prince William Quiet,4/21/2025,Michael Mitchell,Nonpartisan,VA,Prince William,824,Water use, Property values,,Door-to-door, Zoning appeals,,Citizens Against Industrial Sprawl,30-44,Too fast
+G120,Santa Clara Rural Preservation Group,4/22/2025,Cynthia Campbell,Independent,CA,Santa Clara,280,Wildlife, Rural character,,Zoning appeals, Petitions,,Clean Grid Coalition,30-44,Too fast
+G121,Stop Akron Data Center,4/22/2025,Susan Moore,Nonpartisan,OH,Akron,83,Property values, Noise,,Zoning appeals, Litigation, Media outreach,,30-44,Too fast
+G122,Fort Wayne Land Use Watchdogs,4/22/2025,Amy Allen,Independent,IN,Fort Wayne,1109,Traffic, Air quality, Water use,Media outreach, Direct action,,Citizens Against Industrial Sprawl,18-29,Right pace
+G123,Charlotte Water Protectors,4/22/2025,Kevin Carter,Independent,NC,Charlotte,1536,Power grid, Noise,,Public comment, Direct action,,Sierra Club affiliate,30-44,Too fast
+G124,Protect Meridian Alliance,4/26/2025,Margaret Jackson,Democrat,MS,Meridian,176,Rural character, Air quality, Traffic,Door-to-door, Social media, Public comment,Citizens Against Industrial Sprawl,45-64,Right pace
+G125,LaPorte Community Defense,4/27/2025,Samuel King,Republican,IN,LaPorte,220,Power grid, Property values,,Direct action, Zoning appeals, Petitions,Data Center Watch,45-64,Right pace
+G126,Keep Rockford Quiet,4/27/2025,Rebecca Taylor,Independent,IL,Rockford,139,Noise, Traffic, Rural character,Litigation, Public comment,,Clean Grid Coalition,45-64,Too fast
+G127,Stop San Jose Data Center,4/28/2025,Tyrone Murphy,Independent,CA,San Jose,129,Tax abatements, Rural character, Power grid,Litigation, Zoning appeals, Direct action,Sierra Club affiliate,45-64,Too fast
+G128,Cary Watchdogs,5/1/2025,Mark Young,Independent,NC,Cary,6117,Water use, Property values,,Media outreach, Public comment, Petitions,Local Sierra Club chapter,45-64,Too fast
+G129,Davenport Water Protectors,5/3/2025,Wei Baker,Independent,IA,Davenport,128,Wildlife, Noise,,Direct action, Zoning appeals,,Citizens Against Industrial Sprawl,18-29,Right pace
+G130,Buckeye Anti-Sprawl Network,5/4/2025,Jonathan Carter,Independent,AZ,Buckeye,353,Power grid, Traffic, Rural character,Social media, Direct action,,Sierra Club affiliate,30-44,Too fast
+G131,Cumberland Anti-Sprawl Network,5/4/2025,Robert Reilly,Republican,PA,Cumberland,74,Traffic, Noise, Tax abatements,Media outreach, Zoning appeals, Social media,Local Sierra Club chapter,45-64,Too fast
+G132,Chandler Grid Defenders,5/10/2025,Aisha Walker,Nonpartisan,AZ,Chandler,3563,Air quality, Property values,,Social media, Media outreach,,Citizens Against Industrial Sprawl,30-44,Too fast
+G133,Safeguard Licking County,5/11/2025,Tyrone Taylor,Nonpartisan,OH,Licking County,509,Wildlife, Noise,,Petitions, Social media, Media outreach,Independent,45-64,Right pace
+G134,Halt Liberty Hyperscale,5/12/2025,Devon Sanders,Republican,MO,Liberty,566,Rural character, Noise,,Petitions, Social media, Direct action,Sierra Club affiliate,18-29,Too fast
+G135,Defend Greensboro Neighborhoods,5/12/2025,Theresa Chen,Independent,NC,Greensboro,238,Power grid, Traffic, Tax abatements,Direct action, Petitions, Zoning appeals,Independent,30-44,Too fast
+G136,Licking County Community Defense,5/14/2025,Joshua Brown,Independent,OH,Licking County,262,Air quality, Water use, Property values,Litigation, Petitions,,Local Sierra Club chapter,65+,Too fast
+G137,Friends of Sacramento,5/15/2025,Susan Brown,Nonpartisan,CA,Sacramento,1159,Traffic, Noise, Rural character,Petitions, Media outreach, Zoning appeals,Citizens Against Industrial Sprawl,45-64,Right pace
+G138,Savannah Water Protectors,5/15/2025,Jonathan Martin,Republican,GA,Savannah,140,Rural character, Air quality,,Petitions, Door-to-door,,,65+,Too fast
+G139,No Data Center Arlington,5/16/2025,Karen O'Brien,Republican,TX,Arlington,776,Wildlife, Tax abatements, Noise,Media outreach, Litigation,,Clean Grid Coalition,45-64,Too fast
+G140,Bellevue Land Use Coalition,5/16/2025,Tyrone Rivera,Democrat,NE,Bellevue,3111,Noise, Air quality, Rural character,Petitions, Door-to-door,,Citizens Against Industrial Sprawl,45-64,Too fast
+G141,Coweta Neighbors United,5/16/2025,Anthony Smith,Independent,GA,Coweta,411,Air quality, Wildlife, Rural character,Petitions, Media outreach, Zoning appeals,Clean Grid Coalition,45-64,Too fast
+G142,Defend Riverside Neighborhoods,5/18/2025,Maria Harris,Nonpartisan,CA,Riverside,65,Water use, Traffic,,Media outreach, Social media,,Clean Grid Coalition,45-64,Right pace
+G143,Stop the Lenoir Data Center,5/19/2025,Lisa Green,Independent,NC,Lenoir,602,Wildlife, Traffic, Rural character,Litigation, Media outreach,,,45-64,Right pace
+G144,No Data Center Mount Pleasant,5/19/2025,Rosa Scott,Nonpartisan,WI,Mount Pleasant,1112,Air quality, Power grid,,Public comment, Social media,,Data Center Watch,65+,Too fast
+G145,Defend Stockton Neighborhoods,5/22/2025,Aisha Smith,Nonpartisan,CA,Stockton,480,Tax abatements, Traffic, Air quality,Direct action, Media outreach, Public comment,Citizens Against Industrial Sprawl,45-64,Right pace
+G146,Save San Antonio Coalition,5/22/2025,Susan White,Republican,TX,San Antonio,562,Rural character, Water use,,Zoning appeals, Public comment,,Sierra Club affiliate,65+,Too fast
+G147,Defend Warren Neighborhoods,5/23/2025,Rosa Sanders,Republican,MI,Warren,1441,Air quality, Water use, Traffic,Direct action, Petitions,,Local Sierra Club chapter,18-29,Too fast
+G148,Safeguard Morrow County,5/24/2025,Jennifer Young,Democrat,OR,Morrow County,652,Property values, Wildlife, Power grid,Media outreach, Litigation,,Citizens Against Industrial Sprawl,18-29,Too fast
+G149,Friends of Lincoln,5/24/2025,Donna Campbell,Independent,NE,Lincoln,129,Power grid, Air quality,,Door-to-door, Petitions,,Citizens Against Industrial Sprawl,18-29,Right pace
+G150,Tracy Land Use Watchdogs,5/25/2025,Catherine Hernandez,Nonpartisan,CA,Tracy,133,Property values, Tax abatements, Wildlife,Door-to-door, Zoning appeals,,Clean Grid Coalition,65+,Right pace
+G151,Concerned Citizens of Altoona,5/25/2025,Gregory Ramirez,Republican,IA,Altoona,209,Rural character, Property values, Water use,Zoning appeals, Social media,,Citizens Against Industrial Sprawl,30-44,Right pace
+G152,Springfield Residents Against Data Centers,5/25/2025,Carlos Murphy,Independent,IL,Springfield,301,Power grid, Traffic,,Petitions, Public comment, Zoning appeals,Clean Grid Coalition,45-64,Too fast
+G153,Des Moines Grid Defenders,5/27/2025,Daniel Allen,Republican,IA,Des Moines,587,Property values, Water use, Traffic,Public comment, Direct action,,Clean Grid Coalition,65+,Right pace
+G154,Port Washington Quality of Life Coalition,5/28/2025,Maria Lee,Republican,WI,Port Washington,1201,Air quality, Noise,,Public comment, Zoning appeals, Media outreach,Independent,30-44,Too slowly
+G155,Protect Elgin Alliance,5/28/2025,Mark Lewis,Republican,IL,Elgin,120,Property values, Power grid, Traffic,Zoning appeals, Direct action, Door-to-door,,30-44,Too fast
+G156,Defend Quincy,6/1/2025,Christopher Roberts,Republican,WA,Quincy,322,Wildlife, Power grid,,Litigation, Door-to-door,,Citizens Against Industrial Sprawl,65+,Right pace
+G157,Stop the Salem Township Data Center,6/3/2025,Rosa Chen,Republican,PA,Salem Township,280,Traffic, Property values,,Media outreach, Litigation, Petitions,Local Sierra Club chapter,30-44,Too fast
+G158,Prineville Neighbors United,6/3/2025,Steven Baker,Republican,OR,Prineville,2703,Power grid, Water use, Property values,Media outreach, Zoning appeals, Door-to-door,,45-64,Too fast
+G159,Erie Grid Defenders,6/4/2025,Christopher Green,Independent,PA,Erie,1621,Water use, Traffic, Noise,Zoning appeals, Media outreach,,Independent,30-44,Too fast
+G160,Stop Medford Data Center,6/4/2025,Joshua Martinez,Democrat,OR,Medford,96,Air quality, Traffic, Property values,Media outreach, Door-to-door, Zoning appeals,Local Sierra Club chapter,45-64,Too fast
+G161,New Carlisle Water & Power Watch,6/5/2025,Heather Foster,Nonpartisan,IN,New Carlisle,735,Property values, Water use,,Media outreach, Petitions, Door-to-door,Data Center Watch,45-64,Too fast
+G162,Auburn Grid Defenders,6/5/2025,Christopher Green,Independent,ME,Auburn,513,Rural character, Air quality,,Social media, Direct action, Media outreach,Local Sierra Club chapter,18-29,Too fast
+G163,Protect Vancouver Alliance,6/6/2025,Mark Robinson,Nonpartisan,WA,Vancouver,2343,Rural character, Water use, Noise,Social media, Petitions,,Data Center Watch,45-64,Too fast
+G164,Keep Kansas City Quiet,6/7/2025,Priya Anderson,Democrat,MO,Kansas City,742,Wildlife, Rural character, Tax abatements,Litigation, Social media,,Sierra Club affiliate,18-29,Too slowly
+G165,Toledo Residents Against Data Centers,6/9/2025,Robert Wright,Democrat,OH,Toledo,74,Tax abatements, Traffic,,Door-to-door, Social media,,Clean Grid Coalition,65+,Too slowly
+G166,Save Dayton Coalition,6/10/2025,Anthony Thomas,Republican,OH,Dayton,53,Tax abatements, Property values, Power grid,Litigation, Direct action, Door-to-door,Clean Grid Coalition,18-29,Too fast
+G167,Defend Grand Rapids Neighborhoods,6/12/2025,Kevin Adams,Independent,MI,Grand Rapids,223,Noise, Property values,,Direct action, Social media,,Clean Grid Coalition,18-29,Right pace
+G168,Salem Township Quality of Life Coalition,6/12/2025,Andrew Murphy,Republican,PA,Salem Township,583,Water use, Tax abatements, Property values,Door-to-door, Zoning appeals,,Citizens Against Industrial Sprawl,30-44,Too fast
+G169,Keep Buckeye Quiet,6/13/2025,Nancy Garcia,Democrat,AZ,Buckeye,400,Water use, Air quality,,Door-to-door, Media outreach,,Local Sierra Club chapter,45-64,Right pace
+G170,Stop Naperville Data Center,6/14/2025,Maria Carter,Republican,IL,Naperville,405,Property values, Noise,,Litigation, Zoning appeals,,Clean Grid Coalition,65+,Too fast
+G171,Friends of Fauquier,6/15/2025,Christopher Scott,Democrat,VA,Fauquier,323,Noise, Power grid, Wildlife,Zoning appeals, Media outreach, Direct action,Local Sierra Club chapter,18-29,Right pace
+G172,Concerned Citizens of Tracy,6/18/2025,Cynthia Patel,Independent,CA,Tracy,1533,Traffic, Wildlife, Rural character,Social media, Door-to-door, Media outreach,Citizens Against Industrial Sprawl,45-64,Too fast
+G173,Keep O'Fallon Quiet,6/19/2025,Sarah Adams,Republican,MO,O'Fallon,247,Power grid, Traffic, Tax abatements,Zoning appeals, Petitions,,Clean Grid Coalition,18-29,Too fast
+G174,No Data Center Lansing,6/20/2025,Tyrone White,Democrat,MI,Lansing,672,Traffic, Air quality,,Direct action, Petitions,,,45-64,Too fast
+G175,Dallas Water Protectors,6/22/2025,Daniel Adams,Nonpartisan,TX,Dallas,2342,Rural character, Property values, Power grid,Door-to-door, Zoning appeals, Public comment,Independent,18-29,Too slowly
+G176,No Data Center Cass County,6/22/2025,Hannah Reilly,Independent,MO,Cass County,655,Water use, Power grid,,Media outreach, Litigation,,Sierra Club affiliate,45-64,Right pace
+G177,Concerned Citizens of Hoffman Estates,6/26/2025,James Cohen,Nonpartisan,IL,Hoffman Estates,1466,Noise, Tax abatements,,Public comment, Petitions,,,18-29,Right pace
+G178,Chandler Rural Preservation Group,6/26/2025,Heather Carter,Nonpartisan,AZ,Chandler,123,Noise, Rural character,,Direct action, Zoning appeals, Petitions,Clean Grid Coalition,18-29,Right pace
+G179,Defend Kansas City,6/27/2025,Devon Davis,Republican,MO,Kansas City,51,Traffic, Air quality,,Petitions, Public comment,,Citizens Against Industrial Sprawl,45-64,Too fast
+G180,Halt Clarksville Hyperscale,6/28/2025,Robert Walker,Independent,TN,Clarksville,333,Power grid, Property values, Tax abatements,Media outreach, Zoning appeals,,Citizens Against Industrial Sprawl,45-64,Right pace
+G181,New Carlisle Neighbors United,7/3/2025,Carlos Ramirez,Republican,IN,New Carlisle,305,Property values, Tax abatements,,Litigation, Direct action,,,30-44,Too fast
+G182,Halt Fort Wayne Hyperscale,7/3/2025,Rosa Chen,Independent,IN,Fort Wayne,1676,Noise, Tax abatements,,Media outreach, Public comment,,Sierra Club affiliate,45-64,Too fast
+G183,No Data Center Iowa City,7/4/2025,Jennifer O'Brien,Independent,IA,Iowa City,370,Power grid, Wildlife,,Petitions, Social media, Public comment,,18-29,Too fast
+G184,Spokane Watchdogs,7/5/2025,Priya Anderson,Nonpartisan,WA,Spokane,365,Water use, Noise, Tax abatements,Petitions, Direct action,,,18-29,Too fast
+G185,Madison County Citizens for Smart Growth,7/6/2025,Hannah Smith,Republican,MS,Madison County,1617,Air quality, Traffic, Water use,Social media, Zoning appeals, Direct action,Data Center Watch,30-44,Too fast
+G186,Stop Tupelo Data Center,7/7/2025,Wei Green,Republican,MS,Tupelo,1094,Rural character, Power grid, Water use,Media outreach, Social media,,Local Sierra Club chapter,65+,Too fast
+G187,Fremont Residents Against Data Centers,7/9/2025,Elizabeth Robinson,Nonpartisan,NE,Fremont,1302,Air quality, Property values,,Litigation, Media outreach,,Data Center Watch,45-64,Too fast
+G188,Lincoln Residents Against Data Centers,7/9/2025,Eric Cohen,Nonpartisan,NE,Lincoln,93,Air quality, Traffic,,Petitions, Door-to-door, Litigation,Independent,30-44,Too fast
+G189,Save Rockford Coalition,7/10/2025,Gregory Thomas,Nonpartisan,IL,Rockford,427,Property values, Rural character, Tax abatements,Direct action, Litigation,,Citizens Against Industrial Sprawl,30-44,Too fast
+G190,Safeguard Umatilla,7/11/2025,Brian Rivera,Independent,OR,Umatilla,220,Air quality, Tax abatements, Rural character,Litigation, Door-to-door, Zoning appeals,Data Center Watch,45-64,Too fast
+G191,Liberty Residents Against Data Centers,7/13/2025,Donna Bennett,Nonpartisan,MO,Liberty,1276,Traffic, Rural character,,Petitions, Public comment,,Local Sierra Club chapter,30-44,Too fast
+G192,Friends of Mount Pleasant,7/16/2025,Robert Baker,Democrat,WI,Mount Pleasant,416,Wildlife, Traffic,,Petitions, Social media,,Clean Grid Coalition,65+,Too fast
+G193,Protect The Dalles Alliance,7/16/2025,Daniel Jackson,Democrat,OR,The Dalles,287,Water use, Air quality,,Petitions, Direct action, Zoning appeals,Citizens Against Industrial Sprawl,65+,Too fast
+G194,Stop the Cedar Rapids Data Center,7/20/2025,Patricia Reilly,Independent,IA,Cedar Rapids,1264,Air quality, Water use,,Social media, Media outreach,,Independent,45-64,Right pace
+G195,Philadelphia Land Use Coalition,7/21/2025,Mark White,Nonpartisan,PA,Philadelphia,472,Noise, Power grid, Traffic,Petitions, Direct action, Litigation,Clean Grid Coalition,30-44,Too fast
+G196,Keep East Wenatchee Quiet,7/25/2025,Thomas Taylor,Nonpartisan,WA,East Wenatchee,811,Air quality, Tax abatements, Rural character,Zoning appeals, Public comment,,Clean Grid Coalition,45-64,Too slowly
+G197,Grand Rapids Environmental Coalition,7/26/2025,Heather White,Independent,MI,Grand Rapids,333,Power grid, Water use, Tax abatements,Direct action, Petitions, Zoning appeals,Local Sierra Club chapter,30-44,Right pace
+G198,Queen Creek Residents Against Data Centers,7/27/2025,Aisha Green,Democrat,AZ,Queen Creek,584,Power grid, Rural character,,Social media, Direct action, Litigation,Citizens Against Industrial Sprawl,45-64,Too fast
+G199,Safeguard Council Bluffs,7/28/2025,Brian Thomas,Republican,IA,Council Bluffs,572,Air quality, Wildlife,,Public comment, Social media,,Sierra Club affiliate,45-64,Too fast
+G200,No Data Center Sanford,8/1/2025,David Sanders,Nonpartisan,ME,Sanford,99,Property values, Water use, Traffic,Public comment, Petitions,,Data Center Watch,18-29,Too fast
+G201,Salem Township Anti-Sprawl Network,8/2/2025,David Walker,Independent,PA,Salem Township,2143,Rural character, Water use, Property values,Petitions, Door-to-door,,,18-29,Right pace
+G202,Stop Columbia Data Center,8/3/2025,Sarah Lee,Democrat,MO,Columbia,1642,Traffic, Power grid,,Public comment, Direct action,,Independent,30-44,Too fast
+G203,Hastings Anti-Sprawl Network,8/3/2025,David Thompson,Democrat,NE,Hastings,360,Noise, Rural character, Water use,Media outreach, Zoning appeals,,Sierra Club affiliate,18-29,Right pace
+G204,No Data Center Beaver Dam,8/4/2025,Diane Anderson,Democrat,WI,Beaver Dam,470,Tax abatements, Water use, Rural character,Direct action, Litigation, Social media,Clean Grid Coalition,65+,Too fast
+G205,Save Salem Township Coalition,8/7/2025,Priya Martinez,Republican,PA,Salem Township,319,Air quality, Traffic, Power grid,Zoning appeals, Public comment, Direct action,,30-44,Too fast
+G206,Fishers Watchdogs,8/8/2025,Gregory Johnson,Republican,IN,Fishers,207,Tax abatements, Rural character,,Door-to-door, Direct action, Litigation,Independent,30-44,Too fast
+G207,Port Washington Land Use Watchdogs,8/9/2025,Joshua Baker,Nonpartisan,WI,Port Washington,961,Power grid, Property values,,Public comment, Litigation, Zoning appeals,Sierra Club affiliate,30-44,Too fast
+G208,No Data Center New Carlisle,8/9/2025,James Garcia,Democrat,IN,New Carlisle,332,Air quality, Wildlife,,Petitions, Social media,,Sierra Club affiliate,30-44,Too slowly
+G209,Stop the Port Washington Data Center,8/10/2025,Susan Allen,Nonpartisan,WI,Port Washington,21,Noise, Property values, Wildlife,Litigation, Door-to-door,,Local Sierra Club chapter,65+,Too fast
+G210,Olive Branch Community Defense,8/10/2025,Lucia Anderson,Republican,MS,Olive Branch,200,Traffic, Wildlife,,Door-to-door, Zoning appeals, Direct action,Independent,30-44,Too slowly
+G211,Keep Kent Quiet,8/10/2025,Diane King,Democrat,WA,Kent,792,Water use, Power grid, Property values,Social media, Media outreach,,,30-44,Too fast
+G212,Sacramento Water & Power Watch,8/11/2025,Jonathan Green,Independent,CA,Sacramento,384,Air quality, Power grid,,Zoning appeals, Media outreach, Public comment,Citizens Against Industrial Sprawl,18-29,Too fast
+G213,Salem Township Citizens for Smart Growth,8/12/2025,Karen Perez,Nonpartisan,PA,Salem Township,1374,Noise, Traffic, Air quality,Direct action, Door-to-door,,,45-64,Too fast
+G214,Mesa Land Use Coalition,8/12/2025,Rebecca Carter,Republican,AZ,Mesa,174,Wildlife, Air quality,,Petitions, Direct action, Public comment,Citizens Against Industrial Sprawl,30-44,Too fast
+G215,Defend Prineville,8/13/2025,Jonathan Kim,Independent,OR,Prineville,464,Property values, Wildlife,,Door-to-door, Zoning appeals, Litigation,,18-29,Too fast
+G216,Citizens Against Ann Arbor Server Farms,8/14/2025,Carlos Nguyen,Independent,MI,Ann Arbor,1552,Tax abatements, Traffic,,Media outreach, Zoning appeals,,Local Sierra Club chapter,18-29,Too fast
+G217,Defend Pinal County,8/15/2025,Brian Ramirez,Nonpartisan,AZ,Pinal County,412,Tax abatements, Rural character,,Door-to-door, Social media, Direct action,Independent,18-29,Too fast
+G218,West Des Moines Quality of Life Coalition,8/16/2025,Devon Harris,Independent,IA,West Des Moines,165,Property values, Noise, Traffic,Door-to-door, Media outreach,,Independent,30-44,Too fast
+G219,Keep Hillsboro Quiet,8/17/2025,Elizabeth Jackson,Independent,OR,Hillsboro,1410,Traffic, Power grid, Noise,Direct action, Door-to-door, Zoning appeals,Independent,45-64,Too fast
+G220,Comanche Neighbors United,8/19/2025,Devon Chen,Nonpartisan,TX,Comanche,746,Air quality, Tax abatements, Power grid,Petitions, Litigation,,Data Center Watch,65+,Too fast
+G221,Stop Joliet Data Center,8/19/2025,Joshua Hernandez,Independent,IL,Joliet,321,Noise, Air quality,,Litigation, Media outreach, Petitions,Clean Grid Coalition,45-64,Right pace
+G222,Tempe Land Use Coalition,8/20/2025,Susan Nelson,Republican,AZ,Tempe,133,Rural character, Noise,,Media outreach, Door-to-door,,Sierra Club affiliate,30-44,Too fast
+G223,Canton Residents Against Data Centers,8/20/2025,Samuel Clark,Republican,MS,Canton,870,Noise, Power grid, Water use,Social media, Door-to-door,,Citizens Against Industrial Sprawl,65+,Too fast
+G224,Stop the New Albany Data Center,8/22/2025,Donna Wilson,Independent,OH,New Albany,3315,Tax abatements, Power grid, Traffic,Zoning appeals, Petitions,,Local Sierra Club chapter,45-64,Too fast
+G225,Citizens Against Newport News Server Farms,8/23/2025,Gregory Wilson,Independent,VA,Newport News,213,Wildlife, Rural character, Property values,Door-to-door, Public comment, Zoning appeals,Independent,18-29,Right pace
+G226,Protect Savannah Alliance,8/23/2025,Tyrone Cohen,Nonpartisan,GA,Savannah,568,Rural character, Power grid, Tax abatements,Direct action, Door-to-door, Social media,Independent,65+,Too fast
+G227,Olive Branch Neighbors United,8/23/2025,Devon Garcia,Nonpartisan,MS,Olive Branch,494,Traffic, Tax abatements,,Litigation, Door-to-door, Direct action,Data Center Watch,45-64,Right pace
+G228,Defend Morrow County,9/2/2025,Diane Allen,Democrat,OR,Morrow County,1380,Water use, Tax abatements,,Zoning appeals, Direct action,,Sierra Club affiliate,18-29,Too fast
+G229,Keep Arlington Quiet,9/3/2025,Margaret Walker,Republican,TX,Arlington,894,Tax abatements, Noise, Traffic,Media outreach, Zoning appeals, Door-to-door,Sierra Club affiliate,45-64,Right pace
+G230,Keep Hastings Quiet,9/4/2025,Sarah O'Brien,Nonpartisan,NE,Hastings,139,Tax abatements, Rural character,,Media outreach, Direct action, Petitions,Data Center Watch,65+,Right pace
+G231,Bangor Watchdogs,9/4/2025,Andrew Carter,Republican,ME,Bangor,539,Power grid, Tax abatements, Rural character,Direct action, Social media, Door-to-door,,45-64,Right pace
+G232,Racine Residents Against Data Centers,9/5/2025,Paul Mitchell,Independent,WI,Racine,543,Traffic, Rural character, Tax abatements,Media outreach, Direct action, Door-to-door,Data Center Watch,45-64,Too fast
+G233,Save Portland Coalition,9/6/2025,David Martinez,Independent,ME,Portland,94,Power grid, Wildlife,,Media outreach, Litigation,,Sierra Club affiliate,30-44,Too fast
+G234,Friends of Maiden,9/6/2025,Carlos Cohen,Independent,NC,Maiden,343,Air quality, Wildlife, Property values,Media outreach, Direct action,,Sierra Club affiliate,18-29,Too fast
+G235,Save Santa Clara Coalition,9/8/2025,Thomas Scott,Democrat,CA,Santa Clara,21,Water use, Tax abatements, Power grid,Litigation, Social media,,Independent,18-29,Right pace
+G236,Protect Kearney Alliance,9/9/2025,Daniel Nelson,Nonpartisan,NE,Kearney,2922,Traffic, Noise,,Petitions, Litigation, Media outreach,Clean Grid Coalition,45-64,Too fast
+G237,Safeguard Umatilla,9/9/2025,Tyrone Thompson,Nonpartisan,OR,Umatilla,87,Property values, Water use,,Social media, Litigation,,Data Center Watch,45-64,Too fast
+G238,Defend Arlington Neighborhoods,9/9/2025,Priya Anderson,Independent,TX,Arlington,418,Tax abatements, Traffic,,Door-to-door, Direct action,,Sierra Club affiliate,45-64,Too fast
+G239,Biddeford Community Defense,9/10/2025,Hannah Foster,Nonpartisan,ME,Biddeford,161,Wildlife, Air quality, Traffic,Litigation, Direct action,,Independent,65+,Too fast
+G240,Norfolk Community Defense,9/11/2025,Wei Lee,Independent,NE,Norfolk,1098,Rural character, Tax abatements,,Zoning appeals, Direct action, Litigation,Data Center Watch,45-64,Too fast
+G241,Umatilla Water & Power Watch,9/12/2025,Tariq Wright,Democrat,OR,Umatilla,811,Tax abatements, Rural character,,Petitions, Media outreach, Litigation,,45-64,Too fast
+G242,No Data Center Mesa,9/12/2025,Wei Foster,Democrat,AZ,Mesa,138,Wildlife, Power grid, Property values,Door-to-door, Direct action, Social media,Independent,45-64,Too fast
+G243,Santa Clara Water & Power Watch,9/13/2025,Elizabeth Mitchell,Independent,CA,Santa Clara,205,Water use, Traffic,,Litigation, Social media, Zoning appeals,,18-29,Too fast
+G244,Citizens Against Sterling Heights Server Farms,9/14/2025,Jennifer Mitchell,Independent,MI,Sterling Heights,355,Traffic, Property values, Noise,Media outreach, Petitions,,Citizens Against Industrial Sprawl,45-64,Too fast
+G245,Buckeye Quality of Life Coalition,9/14/2025,Patricia Anderson,Democrat,AZ,Buckeye,506,Power grid, Wildlife,,Door-to-door, Social media, Direct action,Independent,45-64,Too slowly
+G246,Defend Hammond Neighborhoods,9/15/2025,Andrew Cohen,Independent,IN,Hammond,190,Water use, Property values, Tax abatements,Litigation, Direct action,,Local Sierra Club chapter,45-64,Too fast
+G247,Keep Eugene Quiet,9/15/2025,Wei Martin,Nonpartisan,OR,Eugene,1160,Rural character, Water use, Tax abatements,Door-to-door, Petitions, Litigation,,45-64,Too fast
+G248,Salem Township Land Use Watchdogs,9/15/2025,Elizabeth Jackson,Independent,PA,Salem Township,843,Wildlife, Noise,,Social media, Petitions, Media outreach,,65+,Too fast
+G249,Save Madison Coalition,9/17/2025,Andrew Nguyen,Nonpartisan,WI,Madison,999,Wildlife, Power grid,,Direct action, Media outreach, Litigation,Citizens Against Industrial Sprawl,45-64,Too fast
+G250,Spotsylvania Quality of Life Coalition,9/19/2025,Hannah Perez,Democrat,VA,Spotsylvania,654,Rural character, Power grid,,Door-to-door, Social media,,Sierra Club affiliate,18-29,Too fast
+G251,New Carlisle Community Defense,9/20/2025,Rebecca Adams,Republican,IN,New Carlisle,419,Property values, Noise, Power grid,Litigation, Media outreach,,Sierra Club affiliate,45-64,Too fast
+G252,Save Hoffman Estates Coalition,9/21/2025,Catherine Adams,Nonpartisan,IL,Hoffman Estates,842,Traffic, Water use,,Public comment, Direct action,,Citizens Against Industrial Sprawl,45-64,Too fast
+G253,Beaverton Anti-Sprawl Network,9/23/2025,Carlos O'Brien,Nonpartisan,OR,Beaverton,631,Traffic, Rural character,,Zoning appeals, Media outreach,,Citizens Against Industrial Sprawl,18-29,Too fast
+G254,Keep Chattanooga Quiet,9/25/2025,Joshua Smith,Independent,TN,Chattanooga,144,Tax abatements, Traffic,,Direct action, Litigation,,Local Sierra Club chapter,45-64,Too fast
+G255,Protect Independence Alliance,9/25/2025,Karen Baker,Republican,MO,Independence,3199,Air quality, Property values,,Media outreach, Direct action, Public comment,Clean Grid Coalition,45-64,Too fast
+G256,Halt Gresham Hyperscale,9/25/2025,Tyrone Rivera,Republican,OR,Gresham,140,Tax abatements, Air quality, Water use,Litigation, Zoning appeals,,Sierra Club affiliate,45-64,Too fast
+G257,Madison County Environmental Coalition,9/25/2025,Matthew Rivera,Independent,MS,Madison County,81,Rural character, Property values,,Direct action, Public comment, Litigation,Clean Grid Coalition,45-64,Too fast
+G258,No Data Center Philadelphia,9/26/2025,Priya Bennett,Independent,PA,Philadelphia,750,Traffic, Air quality, Wildlife,Door-to-door, Litigation,,Clean Grid Coalition,65+,Too fast
+G259,San Antonio Community Defense,9/26/2025,Michael Allen,Nonpartisan,TX,San Antonio,326,Traffic, Tax abatements, Power grid,Petitions, Door-to-door,,Citizens Against Industrial Sprawl,65+,Right pace
+G260,Grand Rapids Community Defense,9/27/2025,Steven Perez,Republican,MI,Grand Rapids,433,Traffic, Power grid,,Direct action, Zoning appeals, Litigation,Data Center Watch,18-29,Too fast
+G261,Fayette Neighbors United,9/28/2025,Wei Perez,Democrat,GA,Fayette,288,Property values, Noise,,Media outreach, Litigation,,Citizens Against Industrial Sprawl,65+,Right pace
+G262,Bend Water Protectors,9/28/2025,Rosa Nguyen,Nonpartisan,OR,Bend,200,Property values, Rural character, Traffic,Door-to-door, Litigation, Petitions,,45-64,Too fast
+G263,Concerned Citizens of Catawba,10/3/2025,Hannah Reilly,Republican,NC,Catawba,207,Water use, Property values,,Public comment, Door-to-door, Litigation,Citizens Against Industrial Sprawl,30-44,Too slowly
+G264,Sioux City Land Use Coalition,10/5/2025,David Clark,Independent,IA,Sioux City,165,Water use, Traffic,,Zoning appeals, Direct action, Social media,Clean Grid Coalition,30-44,Too fast
+G265,Safeguard Mansfield,10/6/2025,Joshua Harris,Independent,GA,Mansfield,491,Tax abatements, Noise, Water use,Direct action, Public comment,,Independent,18-29,Too fast
+G266,Canton Water & Power Watch,10/7/2025,Jonathan Patel,Democrat,MS,Canton,104,Wildlife, Property values,,Media outreach, Litigation, Petitions,Clean Grid Coalition,65+,Too fast
+G267,Save Umatilla Coalition,10/8/2025,Rebecca Anderson,Democrat,OR,Umatilla,392,Water use, Wildlife,,Litigation, Petitions, Door-to-door,Independent,65+,Too fast
+G268,Sanford Community Defense,10/12/2025,Aisha Clark,Nonpartisan,ME,Sanford,192,Traffic, Tax abatements,,Public comment, Petitions, Media outreach,Clean Grid Coalition,65+,Too fast
+G269,Protect Waukesha Alliance,10/12/2025,Christopher Lee,Nonpartisan,WI,Waukesha,227,Rural character, Water use,,Direct action, Public comment,,Sierra Club affiliate,30-44,Right pace
+G270,Keep Bellevue Quiet,10/14/2025,Lucia Mitchell,Independent,NE,Bellevue,241,Noise, Air quality,,Social media, Door-to-door,,,45-64,Too fast
+G271,Save Hood County Coalition,10/16/2025,Priya Sanders,Independent,TX,Hood County,787,Rural character, Wildlife, Power grid,Social media, Zoning appeals,,Data Center Watch,18-29,Too fast
+G272,Kansas City Water Protectors,10/16/2025,Theresa Nguyen,Independent,MO,Kansas City,482,Noise, Property values, Air quality,Social media, Litigation, Media outreach,Data Center Watch,45-64,Too fast
+G273,Defend Pittsburgh Neighborhoods,10/19/2025,Kevin Smith,Republican,PA,Pittsburgh,119,Air quality, Traffic, Property values,Social media, Petitions, Zoning appeals,Sierra Club affiliate,18-29,Too fast
+G274,Protect Sandy Springs Alliance,10/21/2025,Theresa Moore,Republican,GA,Sandy Springs,198,Rural character, Wildlife, Tax abatements,Public comment, Social media,,Citizens Against Industrial Sprawl,30-44,Right pace
+G275,Defend Austin Neighborhoods,10/21/2025,Tyrone Wright,Nonpartisan,TX,Austin,184,Noise, Tax abatements,,Direct action, Public comment,,,18-29,Right pace
+G276,Concerned Citizens of Moses Lake,10/25/2025,Steven King,Nonpartisan,WA,Moses Lake,995,Power grid, Property values,,Litigation, Media outreach,,Citizens Against Industrial Sprawl,65+,Too fast
+G277,No Data Center Plano,10/27/2025,Andrew Allen,Nonpartisan,TX,Plano,63,Wildlife, Rural character,,Door-to-door, Media outreach, Zoning appeals,Independent,65+,Too fast
+G278,Caldwell County Water & Power Watch,10/28/2025,Amy Carter,Independent,NC,Caldwell County,657,Wildlife, Air quality, Water use,Zoning appeals, Direct action, Media outreach,,65+,Too fast
+G279,San Antonio Water Protectors,10/28/2025,Linda Young,Democrat,TX,San Antonio,3632,Tax abatements, Traffic, Noise,Media outreach, Social media, Door-to-door,Clean Grid Coalition,30-44,Too fast
+G280,No Data Center Licking County,11/1/2025,Janet Allen,Independent,OH,Licking County,101,Water use, Noise,,Public comment, Litigation,,Citizens Against Industrial Sprawl,65+,Too fast
+G281,Gulfport Community Defense,11/3/2025,Rosa Walker,Nonpartisan,MS,Gulfport,487,Power grid, Noise,,Petitions, Media outreach, Direct action,Independent,30-44,Too fast
+G282,Defend Austin Neighborhoods,11/6/2025,Jennifer Adams,Democrat,TX,Austin,408,Air quality, Property values, Tax abatements,Litigation, Zoning appeals, Petitions,Sierra Club affiliate,30-44,Too fast
+G283,No Data Center Lenoir,11/6/2025,Daniel Nguyen,Nonpartisan,NC,Lenoir,641,Property values, Noise,,Door-to-door, Petitions, Litigation,Local Sierra Club chapter,18-29,Right pace
+G284,Madison County Citizens for Smart Growth,11/10/2025,Amy Reilly,Independent,MS,Madison County,121,Water use, Property values,,Social media, Media outreach, Zoning appeals,Independent,30-44,Too slowly
+G285,Keep Augusta Quiet,11/10/2025,Anthony Cohen,Democrat,ME,Augusta,2040,Tax abatements, Rural character,,Social media, Public comment, Litigation,Independent,30-44,Too fast
+G286,Save Quincy Coalition,11/11/2025,Paul Garcia,Independent,WA,Quincy,82,Property values, Noise, Traffic,Litigation, Media outreach, Public comment,Clean Grid Coalition,45-64,Too fast
+G287,Defend Biddeford Neighborhoods,11/17/2025,Donna Wilson,Nonpartisan,ME,Biddeford,549,Wildlife, Water use,,Direct action, Litigation, Media outreach,Clean Grid Coalition,30-44,Too slowly
+G288,Lancaster Watchdogs,11/17/2025,Kevin Brown,Democrat,PA,Lancaster,1223,Tax abatements, Noise,,Litigation, Direct action, Door-to-door,,65+,Right pace
+G289,Hastings Grid Defenders,11/19/2025,Margaret Mitchell,Nonpartisan,NE,Hastings,595,Property values, Power grid, Water use,Public comment, Social media, Petitions,Independent,45-64,Right pace
+G290,East Wenatchee Community Defense,11/21/2025,Amy Patel,Nonpartisan,WA,East Wenatchee,1497,Water use, Power grid, Air quality,Door-to-door, Litigation, Media outreach,Clean Grid Coalition,65+,Too fast
+G291,Medford Water Protectors,11/21/2025,Brian Jackson,Democrat,OR,Medford,116,Air quality, Tax abatements,,Zoning appeals, Social media,,Citizens Against Industrial Sprawl,45-64,Too fast
+G292,Licking County Rural Preservation Group,11/22/2025,Joshua Nelson,Nonpartisan,OH,Licking County,286,Traffic, Noise, Rural character,Public comment, Media outreach, Door-to-door,,45-64,Too fast
+G293,Morrow County Neighbors United,11/22/2025,Mark Campbell,Democrat,OR,Morrow County,628,Property values, Water use, Power grid,Media outreach, Litigation,,,65+,Too fast
+G294,Stop the Fayette Data Center,11/22/2025,Thomas Foster,Nonpartisan,GA,Fayette,853,Property values, Power grid,,Public comment, Social media,,Local Sierra Club chapter,30-44,Too fast
+G295,Culpeper Water & Power Watch,11/22/2025,Brian Murphy,Republican,VA,Culpeper,507,Tax abatements, Wildlife, Air quality,Media outreach, Door-to-door,,Local Sierra Club chapter,65+,Too fast
+G296,Tacoma Land Use Coalition,11/26/2025,Jonathan Thomas,Democrat,WA,Tacoma,226,Property values, Rural character, Tax abatements,Social media, Direct action,,Local Sierra Club chapter,45-64,Too fast
+G297,Defend Lenoir,11/26/2025,Margaret Clark,Republican,NC,Lenoir,3903,Noise, Power grid, Traffic,Zoning appeals, Social media, Public comment,Local Sierra Club chapter,30-44,Right pace
+G298,Lancaster Community Defense,12/2/2025,Paul Green,Independent,PA,Lancaster,271,Property values, Air quality,,Door-to-door, Direct action,,Sierra Club affiliate,65+,Too fast
+G299,Defend Columbus Neighborhoods,12/3/2025,Devon Martin,Independent,GA,Columbus,322,Property values, Tax abatements, Air quality,Media outreach, Direct action,,,45-64,Too fast
+G300,No Data Center Hillsboro,12/3/2025,Anthony Wright,Nonpartisan,OR,Hillsboro,582,Power grid, Water use, Property values,Social media, Public comment,,Clean Grid Coalition,45-64,Too fast
+G301,Chattanooga Grid Defenders,12/3/2025,Margaret Green,Democrat,TN,Chattanooga,315,Traffic, Wildlife,,Door-to-door, Media outreach, Social media,Local Sierra Club chapter,30-44,Too fast
+G302,Concerned Citizens of The Dalles,12/5/2025,Amy Brown,Democrat,OR,The Dalles,418,Tax abatements, Traffic,,Direct action, Public comment,,,30-44,Right pace
+G303,Defend Bakersfield Neighborhoods,12/6/2025,Eric Smith,Nonpartisan,CA,Bakersfield,2476,Property values, Air quality, Rural character,Media outreach, Zoning appeals,,Sierra Club affiliate,45-64,Too fast
+G304,Keep Canton Quiet,12/7/2025,Theresa Reilly,Nonpartisan,OH,Canton,561,Power grid, Water use, Noise,Petitions, Litigation, Door-to-door,Local Sierra Club chapter,65+,Too slowly
+G305,Safeguard Ypsilanti,12/7/2025,Patricia Bennett,Independent,MI,Ypsilanti,406,Wildlife, Air quality,,Media outreach, Litigation,,Data Center Watch,45-64,Too fast
+G306,Keep Hood County Quiet,12/8/2025,Maria Davis,Nonpartisan,TX,Hood County,179,Water use, Tax abatements, Property values,Litigation, Zoning appeals,,Independent,30-44,Too fast
+G307,Stop the Moses Lake Data Center,12/8/2025,Gregory Lee,Republican,WA,Moses Lake,409,Air quality, Traffic, Power grid,Public comment, Media outreach, Litigation,Clean Grid Coalition,30-44,Too fast
+G308,Save Chattanooga Coalition,12/10/2025,Brian Allen,Independent,TN,Chattanooga,367,Rural character, Tax abatements,,Petitions, Zoning appeals,,Local Sierra Club chapter,30-44,Too fast
+G309,Defend Pinal County,12/14/2025,Heather Roberts,Independent,AZ,Pinal County,629,Wildlife, Power grid, Water use,Petitions, Zoning appeals,,Local Sierra Club chapter,45-64,Right pace
+G310,Dubuque Anti-Sprawl Network,12/14/2025,Susan Baker,Independent,IA,Dubuque,5232,Water use, Traffic, Property values,Door-to-door, Direct action,,Sierra Club affiliate,45-64,Too fast
+G311,Protect Fort Worth Alliance,12/16/2025,Joshua Rivera,Nonpartisan,TX,Fort Worth,402,Property values, Traffic, Air quality,Door-to-door, Petitions,,Sierra Club affiliate,45-64,Too fast
+G312,Quincy Anti-Sprawl Network,12/19/2025,Tyrone Allen,Democrat,WA,Quincy,227,Water use, Property values,,Zoning appeals, Social media, Petitions,Data Center Watch,30-44,Too fast
+G313,Social Circle Water & Power Watch,12/19/2025,Steven Hill,Republican,GA,Social Circle,354,Tax abatements, Traffic, Water use,Public comment, Media outreach, Petitions,Citizens Against Industrial Sprawl,18-29,Too fast
+G314,Safeguard Licking County,12/22/2025,Thomas Mitchell,Democrat,OH,Licking County,287,Property values, Water use,,Petitions, Media outreach, Direct action,Independent,65+,Too fast
+G315,Stop Akron Data Center,12/23/2025,Aisha Roberts,Nonpartisan,OH,Akron,286,Traffic, Water use,,Petitions, Media outreach,,Sierra Club affiliate,45-64,Too fast
+G316,El Paso Water Protectors,12/24/2025,Thomas Smith,Nonpartisan,TX,El Paso,290,Traffic, Rural character,,Public comment, Petitions,,Clean Grid Coalition,65+,Too fast
+G317,Halt Cleveland Hyperscale,12/26/2025,Robert Thompson,Republican,OH,Cleveland,51,Power grid, Rural character,,Zoning appeals, Door-to-door, Petitions,,30-44,Too fast
+G318,Safeguard Moses Lake,1/1/2026,Elizabeth Brown,Nonpartisan,WA,Moses Lake,2413,Property values, Noise,,Petitions, Door-to-door,,,30-44,Too fast
+G319,New Albany Water & Power Watch,1/1/2026,Brian Baker,Republican,OH,New Albany,145,Traffic, Air quality, Power grid,Public comment, Direct action,,Citizens Against Industrial Sprawl,65+,Right pace
+G320,Safeguard Catawba,1/2/2026,Brian Brown,Independent,NC,Catawba,777,Power grid, Property values,,Media outreach, Social media,,,65+,Too fast
+G321,Mt. Juliet Rural Preservation Group,1/3/2026,Rosa Nguyen,Independent,TN,Mt. Juliet,207,Tax abatements, Wildlife, Rural character,Door-to-door, Social media, Public comment,Local Sierra Club chapter,18-29,Right pace
+G322,Friends of Papillion,1/4/2026,Catherine Allen,Independent,NE,Papillion,3176,Tax abatements, Air quality, Noise,Zoning appeals, Public comment, Petitions,Sierra Club affiliate,65+,Too fast
+G323,Protect Sacramento Alliance,1/4/2026,Anthony Nguyen,Nonpartisan,CA,Sacramento,823,Air quality, Wildlife, Tax abatements,Social media, Litigation, Door-to-door,Sierra Club affiliate,45-64,Too fast
+G324,Waukesha Land Use Coalition,1/5/2026,David Walker,Independent,WI,Waukesha,427,Rural character, Property values, Water use,Petitions, Direct action, Zoning appeals,Clean Grid Coalition,30-44,Too slowly
+G325,Keep Salem Township Quiet,1/5/2026,Karen Campbell,Independent,PA,Salem Township,462,Traffic, Air quality, Power grid,Social media, Zoning appeals,,Sierra Club affiliate,65+,Right pace
+G326,Bangor Land Use Coalition,1/6/2026,Theresa Young,Democrat,ME,Bangor,165,Traffic, Power grid,,Door-to-door, Media outreach, Public comment,Clean Grid Coalition,65+,Too fast
+G327,Fresno Anti-Sprawl Network,1/6/2026,Catherine Clark,Independent,CA,Fresno,939,Property values, Air quality,,Zoning appeals, Petitions,,Citizens Against Industrial Sprawl,18-29,Too fast
+G328,Omaha Citizens for Smart Growth,1/7/2026,Linda Johnson,Nonpartisan,NE,Omaha,451,Tax abatements, Water use,,Door-to-door, Petitions,,Data Center Watch,45-64,Too fast
+G329,Stop the Queen Creek Data Center,1/8/2026,Mark Thomas,Democrat,AZ,Queen Creek,1052,Wildlife, Traffic,,Direct action, Public comment, Door-to-door,,65+,Too fast
+G330,Everett Residents Against Data Centers,1/9/2026,Samuel King,Independent,WA,Everett,549,Tax abatements, Property values, Power grid,Direct action, Petitions, Zoning appeals,Citizens Against Industrial Sprawl,45-64,Right pace
+G331,Citizens Against Kent Server Farms,1/9/2026,Anthony Rivera,Republican,WA,Kent,2042,Water use, Traffic, Power grid,Zoning appeals, Door-to-door, Litigation,Local Sierra Club chapter,45-64,Too fast
+G332,Jackson Residents Against Data Centers,1/11/2026,Priya Perez,Independent,TN,Jackson,1104,Traffic, Wildlife, Power grid,Public comment, Zoning appeals, Door-to-door,Local Sierra Club chapter,18-29,Right pace
+G333,Protect Des Moines Alliance,1/11/2026,Rebecca Adams,Nonpartisan,IA,Des Moines,978,Rural character, Air quality,,Zoning appeals, Litigation,,Data Center Watch,30-44,Right pace
+G334,Cary Residents Against Data Centers,1/13/2026,Hannah Hernandez,Nonpartisan,NC,Cary,702,Traffic, Noise,,Public comment, Litigation, Direct action,,45-64,Too fast
+G335,Columbus Grid Defenders,1/13/2026,Anthony Campbell,Independent,OH,Columbus,323,Air quality, Power grid,,Social media, Petitions, Media outreach,Local Sierra Club chapter,18-29,Too fast
+G336,O'Fallon Community Defense,1/14/2026,Rosa Reilly,Nonpartisan,MO,O'Fallon,649,Tax abatements, Water use,,Petitions, Media outreach,,Data Center Watch,45-64,Too fast
+G337,Stop Chicago Data Center,1/14/2026,Sarah Brown,Nonpartisan,IL,Chicago,82,Noise, Water use,,Direct action, Public comment,,Data Center Watch,18-29,Too fast
+G338,Defend Ann Arbor Neighborhoods,1/14/2026,Matthew Murphy,Nonpartisan,MI,Ann Arbor,132,Power grid, Tax abatements,,Door-to-door, Zoning appeals, Litigation,Local Sierra Club chapter,45-64,Too fast
+G339,Lancaster Neighbors United,1/15/2026,Mark Johnson,Republican,PA,Lancaster,296,Traffic, Rural character,,Social media, Zoning appeals, Petitions,Local Sierra Club chapter,30-44,Too fast
+G340,Defend Cass County,1/15/2026,David Walker,Nonpartisan,MO,Cass County,1273,Water use, Power grid,,Social media, Public comment, Direct action,Sierra Club affiliate,45-64,Too fast
+G341,Bloomington Grid Defenders,1/16/2026,Heather Martinez,Independent,IN,Bloomington,2334,Power grid, Water use, Wildlife,Direct action, Public comment,,Data Center Watch,30-44,Too fast
+G342,Citizens Against Flint Server Farms,1/16/2026,Eric Anderson,Independent,MI,Flint,1676,Wildlife, Tax abatements, Property values,Public comment, Zoning appeals,,Citizens Against Industrial Sprawl,65+,Too fast
+G343,Rockford Community Defense,1/16/2026,Eric Thomas,Democrat,IL,Rockford,313,Tax abatements, Property values, Traffic,Public comment, Social media,,Independent,65+,Too fast
+G344,Stop the Santa Clara Data Center,1/17/2026,Catherine Wilson,Nonpartisan,CA,Santa Clara,571,Rural character, Noise, Wildlife,Door-to-door, Social media, Media outreach,Independent,30-44,Too fast
+G345,Save Vancouver Coalition,1/17/2026,Robert Campbell,Democrat,WA,Vancouver,308,Air quality, Traffic,,Media outreach, Public comment,,,65+,Too fast
+G346,Ames Community Defense,1/17/2026,Carlos Sanders,Republican,IA,Ames,169,Noise, Tax abatements,,Media outreach, Public comment, Litigation,Local Sierra Club chapter,30-44,Too fast
+G347,Mt. Juliet Anti-Sprawl Network,1/17/2026,Aisha Roberts,Republican,TN,Mt. Juliet,769,Property values, Rural character,,Petitions, Litigation,,Clean Grid Coalition,45-64,Too fast
+G348,Virginia Beach Residents Against Data Centers,1/17/2026,Carlos Nguyen,Nonpartisan,VA,Virginia Beach,71,Air quality, Noise,,Direct action, Media outreach, Door-to-door,,45-64,Too fast
+G349,Keep Kent Quiet,1/17/2026,Patricia White,Republican,WA,Kent,1035,Water use, Property values, Traffic,Petitions, Zoning appeals, Media outreach,Sierra Club affiliate,45-64,Right pace
+G350,Stockton Land Use Coalition,1/18/2026,Robert King,Independent,CA,Stockton,1809,Property values, Tax abatements, Power grid,Direct action, Petitions,,Citizens Against Industrial Sprawl,30-44,Too fast
+G351,Peoria Grid Defenders,1/18/2026,David Chen,Republican,IL,Peoria,1541,Tax abatements, Noise, Power grid,Zoning appeals, Litigation, Direct action,Citizens Against Industrial Sprawl,30-44,Too fast
+G352,Hammond Water Protectors,1/19/2026,Andrew Young,Nonpartisan,IN,Hammond,2634,Water use, Power grid,,Direct action, Media outreach,,Citizens Against Industrial Sprawl,45-64,Too fast
+G353,Hilliard Anti-Sprawl Network,1/19/2026,Andrew Lee,Independent,OH,Hilliard,326,Traffic, Property values, Noise,Door-to-door, Direct action,,Independent,65+,Too fast
+G354,Savannah Watchdogs,1/19/2026,Robert Robinson,Nonpartisan,GA,Savannah,93,Water use, Tax abatements, Wildlife,Media outreach, Social media,,Clean Grid Coalition,45-64,Too fast
+G355,Philadelphia Water Protectors,1/20/2026,Diane Roberts,Democrat,PA,Philadelphia,117,Water use, Rural character,,Media outreach, Zoning appeals,,Independent,65+,Too fast
+G356,Ames Watchdogs,1/20/2026,Cynthia Carter,Democrat,IA,Ames,6384,Traffic, Air quality,,Litigation, Public comment, Media outreach,Citizens Against Industrial Sprawl,65+,Too fast
+G357,Columbus Anti-Sprawl Network,1/20/2026,Janet Robinson,Democrat,OH,Columbus,292,Traffic, Rural character,,Zoning appeals, Media outreach, Petitions,Local Sierra Club chapter,30-44,Right pace
+G358,Safeguard Kansas City,1/21/2026,Maria Bennett,Republican,MO,Kansas City,1799,Rural character, Noise, Property values,Litigation, Door-to-door,,,30-44,Too slowly
+G359,Halt Sanford Hyperscale,1/21/2026,Robert Wilson,Republican,ME,Sanford,380,Power grid, Noise, Water use,Petitions, Litigation, Media outreach,Data Center Watch,45-64,Too fast
+G360,Halt Plano Hyperscale,1/21/2026,Donna Bennett,Independent,TX,Plano,313,Property values, Rural character,,Petitions, Direct action,,Local Sierra Club chapter,30-44,Too fast
+G361,Save Milwaukee Coalition,1/21/2026,Jennifer Kim,Democrat,WI,Milwaukee,342,Rural character, Property values, Tax abatements,Media outreach, Petitions, Door-to-door,Independent,45-64,Right pace
+G362,Stop Franklin Data Center,1/22/2026,Samuel King,Nonpartisan,TN,Franklin,1429,Property values, Air quality,,Direct action, Media outreach, Litigation,Citizens Against Industrial Sprawl,18-29,Too fast
+G363,Lenoir Citizens for Smart Growth,1/22/2026,Priya Ramirez,Independent,NC,Lenoir,135,Air quality, Tax abatements, Power grid,Social media, Public comment, Direct action,Sierra Club affiliate,30-44,Too slowly
+G364,Defend Morrow County,1/22/2026,Robert Perez,Independent,OR,Morrow County,1370,Water use, Air quality, Tax abatements,Direct action, Social media,,Sierra Club affiliate,18-29,Too fast
+G365,No Data Center Maiden,1/23/2026,Matthew Lewis,Nonpartisan,NC,Maiden,565,Rural character, Tax abatements,,Direct action, Litigation,,Data Center Watch,18-29,Too fast
+G366,Sterling Heights Community Defense,1/24/2026,Samuel Clark,Nonpartisan,MI,Sterling Heights,132,Power grid, Water use, Traffic,Direct action, Public comment,,Sierra Club affiliate,65+,Right pace
+G367,Stop Riverside Data Center,1/25/2026,Michael Davis,Democrat,CA,Riverside,659,Noise, Rural character,,Door-to-door, Zoning appeals, Direct action,,45-64,Too slowly
+G368,Saline Quality of Life Coalition,1/27/2026,Thomas Perez,Nonpartisan,MI,Saline,566,Wildlife, Power grid,,Door-to-door, Petitions,,Citizens Against Industrial Sprawl,65+,Too fast
+G369,Grand Rapids Rural Preservation Group,1/27/2026,Thomas Bennett,Independent,MI,Grand Rapids,200,Air quality, Traffic,,Direct action, Petitions, Litigation,Independent,30-44,Too slowly
+G370,Save Hampton Coalition,1/28/2026,Thomas Clark,Nonpartisan,VA,Hampton,226,Air quality, Tax abatements, Wildlife,Zoning appeals, Direct action, Social media,Citizens Against Industrial Sprawl,45-64,Too fast
+G371,Save Everett Coalition,1/28/2026,Priya Anderson,Republican,WA,Everett,164,Air quality, Rural character,,Petitions, Zoning appeals,,Data Center Watch,45-64,Too fast
+G372,Halt Madison County Hyperscale,2/1/2026,David Reilly,Republican,MS,Madison County,545,Rural character, Power grid,,Zoning appeals, Litigation,,Data Center Watch,30-44,Too fast
+G373,Springfield Community Defense,2/3/2026,Lucia Ramirez,Nonpartisan,IL,Springfield,228,Wildlife, Water use,,Social media, Media outreach,,Citizens Against Industrial Sprawl,30-44,Too fast
+G374,Los Angeles Land Use Coalition,2/3/2026,Diane Lee,Nonpartisan,CA,Los Angeles,335,Rural character, Property values, Wildlife,Litigation, Door-to-door, Petitions,Independent,30-44,Too fast
+G375,Concerned Citizens of Hoffman Estates,2/3/2026,Wei Roberts,Nonpartisan,IL,Hoffman Estates,368,Property values, Water use, Rural character,Zoning appeals, Social media,,Citizens Against Industrial Sprawl,65+,Too fast
+G376,Stop Des Moines Data Center,2/5/2026,Tyrone Bennett,Republican,IA,Des Moines,458,Traffic, Air quality,,Litigation, Petitions,,,65+,Too fast
+G377,Keep Columbia Quiet,2/6/2026,Samuel Carter,Independent,MO,Columbia,121,Rural character, Wildlife, Property values,Social media, Media outreach, Door-to-door,Data Center Watch,30-44,Right pace
+G378,Defend St. Louis Neighborhoods,2/10/2026,Aisha Martinez,Republican,MO,St. Louis,636,Tax abatements, Property values,,Petitions, Media outreach,,,65+,Too fast
+G379,Defend Houston Neighborhoods,2/10/2026,Cynthia Murphy,Independent,TX,Houston,696,Traffic, Tax abatements,,Public comment, Zoning appeals, Door-to-door,Independent,18-29,Too fast
+G380,Friends of Cass County,2/11/2026,Tariq O'Brien,Independent,MO,Cass County,138,Air quality, Power grid, Tax abatements,Public comment, Petitions,,Independent,30-44,Right pace
+G381,Protect Kansas City Alliance,2/13/2026,Elizabeth Lee,Democrat,MO,Kansas City,513,Noise, Property values, Tax abatements,Public comment, Social media, Direct action,Citizens Against Industrial Sprawl,30-44,Too fast
+G382,Port Washington Community Defense,2/13/2026,Amy Chen,Nonpartisan,WI,Port Washington,259,Property values, Tax abatements,,Direct action, Door-to-door, Social media,,65+,Too fast
+G383,No Data Center Morrow County,2/14/2026,Cynthia Murphy,Nonpartisan,OR,Morrow County,975,Traffic, Rural character,,Door-to-door, Litigation,,Data Center Watch,45-64,Right pace
+G384,South Bend Grid Defenders,2/14/2026,Robert Foster,Independent,IN,South Bend,260,Air quality, Rural character, Tax abatements,Social media, Petitions,,Citizens Against Industrial Sprawl,65+,Too fast
+G385,Los Angeles Watchdogs,2/17/2026,Brian Young,Independent,CA,Los Angeles,300,Property values, Power grid,,Litigation, Media outreach, Social media,Sierra Club affiliate,18-29,Too fast
+G386,Protect Savannah Alliance,2/17/2026,Lucia Campbell,Republican,GA,Savannah,1386,Rural character, Power grid,,Petitions, Social media,,,65+,Too fast
+G387,Greensboro Community Defense,2/18/2026,Devon Sanders,Republican,NC,Greensboro,123,Property values, Air quality,,Door-to-door, Direct action, Petitions,,45-64,Right pace
+G388,Mesa Watchdogs,2/18/2026,Jonathan Hernandez,Republican,AZ,Mesa,2578,Water use, Property values, Power grid,Social media, Zoning appeals,,Data Center Watch,30-44,Too fast
+G389,San Antonio Community Defense,2/19/2026,Jonathan Roberts,Nonpartisan,TX,San Antonio,1423,Water use, Rural character,,Media outreach, Door-to-door,,,65+,Too fast
+G390,Mount Pleasant Neighbors United,2/20/2026,Steven Scott,Democrat,WI,Mount Pleasant,530,Wildlife, Rural character,,Social media, Litigation, Zoning appeals,,30-44,Right pace
+G391,Defend Iowa City Neighborhoods,2/21/2026,Wei Rivera,Nonpartisan,IA,Iowa City,69,Tax abatements, Rural character,,Petitions, Direct action,,Citizens Against Industrial Sprawl,30-44,Too fast
+G392,Cumberland Water & Power Watch,2/23/2026,Margaret Smith,Nonpartisan,PA,Cumberland,277,Air quality, Traffic, Rural character,Door-to-door, Litigation,,Data Center Watch,18-29,Right pace
+G393,Halt Fishers Hyperscale,2/25/2026,Janet Thomas,Nonpartisan,IN,Fishers,663,Air quality, Wildlife, Power grid,Zoning appeals, Social media, Media outreach,Local Sierra Club chapter,65+,Too fast
+G394,Save Sacramento Coalition,2/25/2026,Andrew Young,Independent,CA,Sacramento,460,Noise, Rural character,,Litigation, Zoning appeals, Social media,Citizens Against Industrial Sprawl,65+,Too fast
+G395,Defend Cleveland Neighborhoods,2/26/2026,Eric Sanders,Republican,OH,Cleveland,2428,Power grid, Traffic,,Litigation, Public comment, Social media,Independent,30-44,Too fast
+G396,Save Council Bluffs Coalition,2/27/2026,Lucia Hernandez,Republican,IA,Council Bluffs,59,Rural character, Air quality,,Media outreach, Litigation,,,65+,Right pace
+G397,Protect Grant County Alliance,2/27/2026,Sarah Walker,Independent,WA,Grant County,1076,Noise, Wildlife, Water use,Litigation, Public comment, Zoning appeals,Data Center Watch,30-44,Too fast
+G398,Protect Mount Pleasant Alliance,2/27/2026,Sarah Scott,Nonpartisan,WI,Mount Pleasant,1640,Air quality, Power grid, Water use,Media outreach, Door-to-door, Public comment,Independent,45-64,Too fast
+G399,DeKalb Residents Against Data Centers,2/28/2026,Maria Anderson,Nonpartisan,IL,DeKalb,92,Property values, Traffic,,Zoning appeals, Public comment,,Independent,65+,Too fast
+G400,Buckeye Land Use Watchdogs,3/1/2026,Theresa Cohen,Nonpartisan,AZ,Buckeye,1985,Power grid, Tax abatements, Wildlife,Media outreach, Petitions,,Sierra Club affiliate,65+,Too fast
+G401,Save Peoria Coalition,3/1/2026,Susan Thompson,Nonpartisan,IL,Peoria,349,Property values, Wildlife,,Door-to-door, Petitions,,,65+,Too fast
+G402,Lincoln Watchdogs,3/2/2026,Priya Foster,Democrat,NE,Lincoln,179,Air quality, Traffic,,Litigation, Petitions, Public comment,Independent,45-64,Too fast
+G403,Des Moines Water Protectors,3/2/2026,Priya O'Brien,Independent,IA,Des Moines,1120,Water use, Air quality,,Media outreach, Social media, Litigation,Independent,30-44,Too fast
+G404,Bakersfield Watchdogs,3/2/2026,Susan Martinez,Democrat,CA,Bakersfield,147,Traffic, Tax abatements,,Zoning appeals, Litigation, Public comment,Independent,65+,Too fast
+G405,Parma Residents Against Data Centers,3/2/2026,Gregory Murphy,Independent,OH,Parma,422,Property values, Water use, Tax abatements,Media outreach, Door-to-door,,Clean Grid Coalition,30-44,Right pace
+G406,Sterling Heights Anti-Sprawl Network,3/2/2026,Donna Rivera,Independent,MI,Sterling Heights,219,Rural character, Water use,,Social media, Litigation, Public comment,Sierra Club affiliate,30-44,Too fast
+G407,Liberty Anti-Sprawl Network,3/3/2026,Rosa Johnson,Nonpartisan,MO,Liberty,128,Rural character, Noise, Power grid,Public comment, Media outreach, Door-to-door,Independent,18-29,Too fast
+G408,Vancouver Anti-Sprawl Network,3/4/2026,Christopher Murphy,Independent,WA,Vancouver,990,Noise, Tax abatements, Water use,Door-to-door, Litigation,,Data Center Watch,30-44,Too slowly
+G409,Iowa City Grid Defenders,3/5/2026,Catherine Murphy,Nonpartisan,IA,Iowa City,752,Water use, Tax abatements,,Social media, Zoning appeals,,Local Sierra Club chapter,65+,Too slowly
+G410,Defend Memphis Neighborhoods,3/6/2026,Janet Hill,Republican,TN,Memphis,273,Air quality, Rural character, Wildlife,Direct action, Media outreach, Litigation,Clean Grid Coalition,30-44,Too fast
+G411,Keep Lockhart Quiet,3/6/2026,Steven O'Brien,Republican,TX,Lockhart,881,Property values, Tax abatements,,Social media, Zoning appeals,,Data Center Watch,18-29,Too fast
+G412,Saline Neighbors United,3/6/2026,Thomas Nelson,Independent,MI,Saline,599,Property values, Rural character, Air quality,Social media, Public comment,,Clean Grid Coalition,45-64,Too fast
+G413,No Data Center Mt. Juliet,3/7/2026,Margaret Ramirez,Nonpartisan,TN,Mt. Juliet,737,Tax abatements, Power grid,,Public comment, Zoning appeals,,Local Sierra Club chapter,30-44,Too fast
+G414,Liberty Land Use Watchdogs,3/7/2026,Robert Clark,Republican,MO,Liberty,288,Noise, Wildlife,,Door-to-door, Zoning appeals,,Data Center Watch,45-64,Too fast
+G415,Protect Round Rock Alliance,3/8/2026,Lisa Patel,Independent,TX,Round Rock,1626,Traffic, Power grid, Tax abatements,Media outreach, Zoning appeals,,Independent,45-64,Right pace
+G416,Friends of Kansas City,3/9/2026,Jonathan Allen,Independent,MO,Kansas City,486,Tax abatements, Rural character,,Social media, Door-to-door, Litigation,,45-64,Too fast
+G417,Stop Kansas City Data Center,3/10/2026,Lisa Allen,Democrat,MO,Kansas City,613,Air quality, Property values, Water use,Direct action, Public comment,,Citizens Against Industrial Sprawl,65+,Too fast
+G418,Keep Bloomington Quiet,3/11/2026,Andrew Garcia,Republican,IN,Bloomington,579,Tax abatements, Air quality, Traffic,Social media, Zoning appeals,,Data Center Watch,45-64,Too fast
+G419,Beaverton Anti-Sprawl Network,3/12/2026,Anthony Walker,Independent,OR,Beaverton,709,Property values, Power grid, Air quality,Petitions, Litigation,,Local Sierra Club chapter,45-64,Too fast
+G420,Stop the Licking County Data Center,3/12/2026,Eric Martinez,Republican,OH,Licking County,1351,Water use, Property values,,Direct action, Door-to-door, Social media,Citizens Against Industrial Sprawl,30-44,Too fast
+G421,No Data Center Riverside,3/12/2026,Gregory Scott,Democrat,CA,Riverside,1023,Noise, Property values,,Door-to-door, Media outreach,,Citizens Against Industrial Sprawl,30-44,Right pace
+G422,Stockton Grid Defenders,3/12/2026,Nancy Lee,Republican,CA,Stockton,238,Air quality, Rural character, Property values,Zoning appeals, Social media,,Data Center Watch,45-64,Too fast
+G423,Lancaster Anti-Sprawl Network,3/12/2026,Daniel Bennett,Independent,PA,Lancaster,321,Power grid, Wildlife,,Social media, Direct action, Petitions,Local Sierra Club chapter,30-44,Too slowly
+G424,Stop Joliet Data Center,3/13/2026,Samuel Sanders,Republican,IL,Joliet,266,Property values, Rural character, Wildlife,Public comment, Direct action, Zoning appeals,Citizens Against Industrial Sprawl,45-64,Too fast
+G425,Augusta Land Use Coalition,3/13/2026,Hannah Clark,Independent,ME,Augusta,940,Traffic, Wildlife,,Door-to-door, Social media,,Sierra Club affiliate,65+,Too fast
+G426,Warren Residents Against Data Centers,3/13/2026,Carlos Perez,Republican,MI,Warren,287,Water use, Air quality, Tax abatements,Direct action, Litigation, Public comment,Local Sierra Club chapter,65+,Too fast
+G427,Springfield Land Use Coalition,3/13/2026,Kevin Nelson,Democrat,MO,Springfield,143,Wildlife, Traffic,,Litigation, Door-to-door, Public comment,,45-64,Right pace
+G428,Cumberland Land Use Watchdogs,3/13/2026,Elizabeth Sanders,Republican,PA,Cumberland,1199,Noise, Property values,,Petitions, Direct action, Social media,,65+,Right pace
+G429,Halt Spotsylvania Hyperscale,3/14/2026,James Ramirez,Nonpartisan,VA,Spotsylvania,333,Tax abatements, Traffic, Wildlife,Door-to-door, Petitions, Social media,Independent,18-29,Too fast
+G430,Hillsboro Watchdogs,3/14/2026,Maria Brown,Democrat,OR,Hillsboro,651,Rural character, Wildlife, Property values,Public comment, Media outreach, Direct action,Citizens Against Industrial Sprawl,18-29,Too fast
+G431,Plano Community Defense,3/14/2026,Matthew Garcia,Independent,TX,Plano,475,Power grid, Wildlife,,Door-to-door, Zoning appeals,,Citizens Against Industrial Sprawl,65+,Too fast
+G432,Sanford Grid Defenders,3/14/2026,Robert King,Independent,ME,Sanford,161,Air quality, Tax abatements, Traffic,Door-to-door, Zoning appeals, Petitions,Clean Grid Coalition,65+,Too fast
+G433,Stop the LaPorte Data Center,3/15/2026,Susan Clark,Independent,IN,LaPorte,55,Tax abatements, Rural character, Property values,Litigation, Social media,,Local Sierra Club chapter,65+,Too fast
+G434,Stop Columbus Data Center,3/15/2026,Janet Bennett,Independent,GA,Columbus,637,Water use, Noise,,Litigation, Zoning appeals, Direct action,Citizens Against Industrial Sprawl,30-44,Right pace
+G435,Douglas County Quality of Life Coalition,3/15/2026,Mark Kim,Independent,GA,Douglas County,1010,Wildlife, Tax abatements,,Litigation, Zoning appeals, Door-to-door,Local Sierra Club chapter,65+,Too fast
+G436,Vancouver Grid Defenders,3/16/2026,Rosa Rivera,Independent,WA,Vancouver,416,Tax abatements, Rural character,,Zoning appeals, Social media,,,45-64,Too fast
+G437,Save Grand Rapids Coalition,3/18/2026,Cynthia O'Brien,Independent,MI,Grand Rapids,407,Wildlife, Tax abatements, Traffic,Litigation, Door-to-door, Direct action,Data Center Watch,30-44,Too fast
+G438,Halt Licking County Hyperscale,3/19/2026,Amy Lee,Democrat,OH,Licking County,735,Property values, Tax abatements, Power grid,Media outreach, Public comment,,Clean Grid Coalition,18-29,Too fast
+G439,Protect Lancaster Alliance,3/19/2026,Cynthia Hernandez,Republican,PA,Lancaster,99,Traffic, Rural character,,Door-to-door, Petitions,,,30-44,Too fast
+G440,Concerned Citizens of Sacramento,3/19/2026,Rebecca Mitchell,Independent,CA,Sacramento,223,Traffic, Tax abatements,,Direct action, Public comment, Petitions,Citizens Against Industrial Sprawl,45-64,Too fast
+G441,Halt Buckeye Hyperscale,3/19/2026,Andrew Roberts,Independent,AZ,Buckeye,438,Rural character, Traffic, Wildlife,Public comment, Door-to-door,,Citizens Against Industrial Sprawl,18-29,Too fast
+G442,Elgin Watchdogs,3/21/2026,Sarah Johnson,Republican,IL,Elgin,138,Rural character, Tax abatements,,Direct action, Zoning appeals, Petitions,,45-64,Too fast
+G443,Stop Franklin Data Center,3/21/2026,Nancy Taylor,Nonpartisan,TN,Franklin,66,Water use, Noise, Wildlife,Litigation, Door-to-door,,Sierra Club affiliate,30-44,Too fast
+G444,Kansas City Community Defense,3/22/2026,Susan Davis,Democrat,MO,Kansas City,285,Power grid, Wildlife,,Petitions, Public comment, Media outreach,Citizens Against Industrial Sprawl,65+,Too fast
+G445,Halt Alexandria Hyperscale,3/22/2026,Wei Johnson,Republican,VA,Alexandria,531,Water use, Air quality, Property values,Door-to-door, Litigation, Petitions,Sierra Club affiliate,18-29,Too fast
+G446,East Wenatchee Land Use Watchdogs,3/23/2026,Rebecca Perez,Independent,WA,East Wenatchee,1443,Water use, Tax abatements,,Direct action, Media outreach,,Citizens Against Industrial Sprawl,30-44,Too fast
+G447,Protect St. Joseph Alliance,3/23/2026,Sarah Garcia,Republican,MO,St. Joseph,160,Traffic, Rural character, Wildlife,Direct action, Petitions,,Sierra Club affiliate,45-64,Too fast
+G448,Defend El Paso Neighborhoods,3/25/2026,Karen King,Republican,TX,El Paso,95,Wildlife, Water use, Rural character,Public comment, Petitions,,Clean Grid Coalition,30-44,Right pace
+G449,Stop Independence Data Center,3/26/2026,Robert Davis,Independent,MO,Independence,2628,Traffic, Air quality,,Litigation, Public comment, Door-to-door,Clean Grid Coalition,45-64,Too fast
+G450,Racine Water Protectors,3/26/2026,Tyrone Reilly,Independent,WI,Racine,390,Property values, Wildlife, Rural character,Media outreach, Social media, Petitions,Sierra Club affiliate,30-44,Too slowly
+G451,Citizens Against Winston-Salem Server Farms,3/27/2026,Patricia Wright,Independent,NC,Winston-Salem,5263,Property values, Wildlife,,Petitions, Direct action, Zoning appeals,Local Sierra Club chapter,30-44,Too fast
+G452,The Dalles Citizens for Smart Growth,3/28/2026,Samuel Perez,Democrat,OR,The Dalles,1178,Noise, Property values,,Litigation, Door-to-door,,Clean Grid Coalition,30-44,Too fast
+G453,Citizens Against Seattle Server Farms,3/28/2026,Thomas Moore,Independent,WA,Seattle,598,Rural character, Traffic,,Litigation, Zoning appeals,,Data Center Watch,65+,Too slowly
+G454,Macon Anti-Sprawl Network,4/1/2026,Rosa Moore,Republican,GA,Macon,378,Property values, Wildlife,,Zoning appeals, Door-to-door, Litigation,Independent,30-44,Too fast
+G455,Manassas Citizens for Smart Growth,4/2/2026,Samuel Scott,Nonpartisan,VA,Manassas,1451,Rural character, Noise,,Petitions, Media outreach, Social media,Sierra Club affiliate,45-64,Too fast
+G456,Rockford Land Use Coalition,4/2/2026,Tariq Martin,Nonpartisan,IL,Rockford,230,Water use, Property values,,Door-to-door, Media outreach, Litigation,Clean Grid Coalition,18-29,Right pace
+G457,Hampton Community Defense,4/2/2026,Susan Brown,Democrat,VA,Hampton,133,Power grid, Traffic,,Zoning appeals, Social media,,,45-64,Right pace
+G458,Vancouver Land Use Coalition,4/2/2026,Devon Adams,Independent,WA,Vancouver,533,Noise, Power grid,,Zoning appeals, Direct action, Public comment,Citizens Against Industrial Sprawl,45-64,Right pace
+G459,Keep Wilmington Quiet,4/2/2026,Thomas Lewis,Independent,NC,Wilmington,364,Water use, Tax abatements,,Media outreach, Petitions, Direct action,Sierra Club affiliate,45-64,Too fast
+G460,Elgin Community Defense,4/3/2026,Thomas Walker,Nonpartisan,IL,Elgin,82,Power grid, Property values,,Media outreach, Social media, Public comment,Citizens Against Industrial Sprawl,18-29,Too fast
+G461,Detroit Anti-Sprawl Network,4/4/2026,Wei Adams,Republican,MI,Detroit,224,Property values, Air quality,,Petitions, Door-to-door, Media outreach,Data Center Watch,45-64,Right pace
+G462,Protect Clarksville Alliance,4/4/2026,Anthony Roberts,Nonpartisan,TN,Clarksville,153,Power grid, Wildlife, Water use,Public comment, Social media, Zoning appeals,,18-29,Too fast
+G463,Defend Cumberland,4/5/2026,Karen Robinson,Republican,PA,Cumberland,1365,Power grid, Air quality,,Direct action, Petitions,,Clean Grid Coalition,30-44,Too fast
+G464,Bend Land Use Coalition,4/5/2026,Paul O'Brien,Democrat,OR,Bend,3756,Power grid, Tax abatements, Rural character,Social media, Litigation,,Independent,18-29,Too fast
+G465,Protect Lenoir Alliance,4/5/2026,Maria Mitchell,Republican,NC,Lenoir,25,Noise, Water use,,Litigation, Zoning appeals,,Local Sierra Club chapter,45-64,Right pace
+G466,Tracy Water & Power Watch,4/5/2026,Eric Taylor,Democrat,CA,Tracy,242,Rural character, Tax abatements,,Media outreach, Public comment, Direct action,Sierra Club affiliate,18-29,Too fast
+G467,Save Macon Coalition,4/5/2026,Wei Robinson,Nonpartisan,GA,Macon,319,Rural character, Noise, Tax abatements,Door-to-door, Petitions,,Local Sierra Club chapter,65+,Right pace
+G468,Fishers Community Defense,4/6/2026,Wei Nelson,Independent,IN,Fishers,828,Property values, Tax abatements, Power grid,Direct action, Door-to-door, Media outreach,Data Center Watch,30-44,Too fast
+G469,Lee's Summit Residents Against Data Centers,4/7/2026,Susan Green,Independent,MO,Lee's Summit,1125,Power grid, Air quality, Noise,Petitions, Direct action,,Local Sierra Club chapter,65+,Too slowly
+G470,Stop Lansing Data Center,4/7/2026,Gregory Perez,Republican,MI,Lansing,180,Water use, Rural character,,Public comment, Petitions, Social media,Independent,45-64,Too fast
+G471,Save Glendale Coalition,4/9/2026,Steven Hill,Republican,AZ,Glendale,31,Air quality, Tax abatements,,Petitions, Social media,,,65+,Too fast
+G472,Olive Branch Land Use Watchdogs,4/9/2026,Andrew Martin,Democrat,MS,Olive Branch,288,Rural character, Air quality,,Litigation, Direct action,,Local Sierra Club chapter,65+,Too fast
+G473,Protect Kansas City Alliance,4/9/2026,Thomas Davis,Independent,MO,Kansas City,105,Noise, Rural character,,Direct action, Social media,,Local Sierra Club chapter,65+,Too fast
+G474,Save Columbus Coalition,4/9/2026,Brian Green,Republican,GA,Columbus,823,Rural character, Air quality,,Litigation, Public comment, Direct action,Independent,65+,Too fast
+G475,Umatilla Rural Preservation Group,4/10/2026,Heather Cohen,Nonpartisan,OR,Umatilla,833,Noise, Rural character,,Door-to-door, Media outreach,,Local Sierra Club chapter,45-64,Right pace
+G476,Quincy Land Use Watchdogs,4/11/2026,Hannah Martin,Independent,WA,Quincy,1120,Air quality, Traffic,,Door-to-door, Public comment, Zoning appeals,Local Sierra Club chapter,65+,Too fast
+G477,Lancaster Environmental Coalition,4/11/2026,Thomas Nguyen,Republican,PA,Lancaster,224,Tax abatements, Air quality,,Direct action, Public comment,,Citizens Against Industrial Sprawl,30-44,Too fast
+G478,Macon Anti-Sprawl Network,4/11/2026,Maria Scott,Republican,GA,Macon,56,Air quality, Property values,,Public comment, Direct action,,Data Center Watch,45-64,Too fast
+G479,Mt. Juliet Citizens for Smart Growth,4/11/2026,Michael King,Nonpartisan,TN,Mt. Juliet,517,Rural character, Tax abatements, Traffic,Direct action, Public comment,,Local Sierra Club chapter,18-29,Too fast
+G480,Stop Sioux City Data Center,4/13/2026,Sarah Lewis,Nonpartisan,IA,Sioux City,599,Noise, Air quality,,Direct action, Litigation,,Sierra Club affiliate,45-64,Right pace
+G481,Grand Rapids Land Use Coalition,4/14/2026,Devon Thomas,Democrat,MI,Grand Rapids,493,Tax abatements, Property values,,Zoning appeals, Social media, Public comment,Data Center Watch,18-29,Too fast
+G482,Protect Warren Alliance,4/15/2026,Sarah Cohen,Independent,MI,Warren,218,Rural character, Traffic,,Petitions, Social media, Door-to-door,Citizens Against Industrial Sprawl,65+,Too fast
+G483,Stop the Port Washington Data Center,4/16/2026,Maria Anderson,Democrat,WI,Port Washington,82,Water use, Air quality,,Social media, Direct action, Public comment,Clean Grid Coalition,65+,Too fast
+G484,South Bend Land Use Coalition,4/16/2026,Jonathan Johnson,Republican,IN,South Bend,310,Property values, Tax abatements,,Litigation, Public comment, Direct action,Data Center Watch,45-64,Too fast
+G485,Save Plano Coalition,4/17/2026,Wei Rivera,Independent,TX,Plano,643,Water use, Property values,,Public comment, Direct action,,Independent,45-64,Too fast
+G486,Protect Morrow County Alliance,4/17/2026,Tyrone Walker,Democrat,OR,Morrow County,4641,Rural character, Traffic, Tax abatements,Social media, Zoning appeals, Direct action,Clean Grid Coalition,45-64,Too fast
+G487,Save Comanche Coalition,4/17/2026,Jennifer Thompson,Republican,TX,Comanche,123,Traffic, Wildlife, Water use,Door-to-door, Litigation,,Clean Grid Coalition,45-64,Too fast
+G488,Halt LaPorte Hyperscale,4/19/2026,Paul Brown,Republican,IN,LaPorte,165,Noise, Traffic,,Petitions, Zoning appeals, Direct action,Sierra Club affiliate,45-64,Too fast
+G489,Iowa City Anti-Sprawl Network,4/20/2026,Sarah Wright,Republican,IA,Iowa City,101,Property values, Wildlife, Noise,Social media, Public comment, Petitions,Sierra Club affiliate,18-29,Too fast
+G490,Lebanon Neighbors United,4/20/2026,Hannah Rivera,Republican,IN,Lebanon,774,Property values, Water use,,Direct action, Zoning appeals, Door-to-door,Citizens Against Industrial Sprawl,45-64,Too fast
+G491,Clarksville Environmental Coalition,4/21/2026,Rosa Clark,Nonpartisan,TN,Clarksville,258,Wildlife, Rural character,,Litigation, Petitions,,Clean Grid Coalition,65+,Too fast
+G492,Concerned Citizens of Prince William,4/23/2026,Robert Bennett,Democrat,VA,Prince William,4472,Property values, Noise,,Direct action, Social media, Zoning appeals,Citizens Against Industrial Sprawl,45-64,Too fast
+G493,Save Rockford Coalition,4/23/2026,Anthony Adams,Republican,IL,Rockford,1944,Water use, Property values, Power grid,Direct action, Media outreach,,Citizens Against Industrial Sprawl,45-64,Too fast
+G494,Stop Macon Data Center,4/24/2026,Tyrone Reilly,Nonpartisan,GA,Macon,709,Air quality, Noise,,Direct action, Zoning appeals,,Sierra Club affiliate,18-29,Too fast
+G495,Save Bangor Coalition,4/24/2026,Aisha Perez,Independent,ME,Bangor,67,Rural character, Traffic, Water use,Public comment, Door-to-door,,,18-29,Too fast
+G496,Portland Land Use Coalition,4/25/2026,Anthony Perez,Nonpartisan,ME,Portland,126,Power grid, Water use,,Media outreach, Public comment,,Independent,45-64,Too fast
+G497,Save Warren Coalition,4/26/2026,Maria Thomas,Nonpartisan,MI,Warren,103,Wildlife, Air quality,,Door-to-door, Public comment, Direct action,Independent,45-64,Too fast
+G498,No Data Center Des Moines,4/26/2026,Rebecca Brown,Republican,IA,Des Moines,182,Power grid, Rural character,,Direct action, Public comment,,Sierra Club affiliate,45-64,Right pace
+G499,Ypsilanti Rural Preservation Group,4/26/2026,Patricia Davis,Nonpartisan,MI,Ypsilanti,648,Wildlife, Rural character, Property values,Social media, Zoning appeals, Direct action,Sierra Club affiliate,45-64,Too fast
+G500,Umatilla Citizens for Smart Growth,4/27/2026,Sarah Adams,Democrat,OR,Umatilla,945,Traffic, Noise, Rural character,Public comment, Direct action,,Clean Grid Coalition,45-64,Too fast

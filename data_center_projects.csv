@@ -1,0 +1,113 @@
+project_id,project_name,company,state,state_name,lat,lon,status,capital_usd_bn_$,announced_date,status_date,power_mw
+DC-1000,Oracle VA Campus 1,Microsoft,VA,Virginia,38.725,-79.265,Cancelled,1.2,11/3/2024,5/17/2025,1500
+DC-1001,Equinix ME Site 2,Google,ME,Maine,44.397,-68.55,Cancelled,0.68,10/11/2024,7/21/2025,120
+DC-1002,Anthropic compute partner MI Campus 3,CoreWeave,MI,Michigan,43.107,-85.76,Blocked,1.69,10/3/2024,7/3/2025,500
+DC-1003,Vantage AZ Hub 4,Meta,AZ,Arizona,32.637,-112.416,Cancelled,0.5,8/25/2024,3/22/2026,500
+DC-1004,QTS IA Facility 5,QTS,IA,Iowa,42.605,-92.649,Blocked,2.27,9/17/2024,9/16/2025,50
+DC-1005,Anthropic compute partner TX Site 6,Meta,TX,Texas,31.915,-99.297,Delayed,0.35,10/18/2024,1/11/2026,120
+DC-1006,xAI ME Campus 7,Vantage,ME,Maine,45.417,-68.259,Delayed,0.6,1/5/2025,1/8/2026,120
+DC-1007,Equinix IN Campus 8,QTS,IN,Indiana,39.989,-86.546,Cancelled,11.87,12/5/2023,4/14/2026,1500
+DC-1008,CoreWeave MI Campus 9,Vantage,MI,Michigan,43.135,-85.596,Active opposition,2.91,4/16/2024,7/31/2025,300
+DC-1009,OpenAI compute partner PA Campus 10,xAI,PA,Pennsylvania,40.827,-78.241,Completed,0.83,11/13/2023,10/13/2025,500
+DC-1010,Digital Realty NE Facility 11,Meta,NE,Nebraska,40.718,-100.477,Completed,13.71,3/30/2024,1/28/2026,1000
+DC-1011,Anthropic compute partner IL Hub 12,OpenAI compute partner,IL,Illinois,39.295,-87.883,Completed,0.6,11/28/2023,10/7/2025,1500
+DC-1012,xAI WA Campus 13,Vantage,WA,Washington,46.574,-120.886,Cancelled,1.46,9/14/2024,8/26/2025,80
+DC-1013,Microsoft IA Campus 14,xAI,IA,Iowa,42.507,-94.057,Cancelled,5.86,3/30/2024,11/25/2025,750
+DC-1014,Microsoft IN Facility 15,Microsoft,IN,Indiana,39.601,-85.513,Delayed,2.97,6/1/2024,6/25/2025,1000
+DC-1015,Vantage IL Campus 16,xAI,IL,Illinois,39.336,-89.751,Blocked,0.95,11/14/2023,2/1/2026,200
+DC-1016,AWS CA Site 17,Equinix,CA,California,36.644,-118.306,Blocked,10.73,2/22/2024,12/19/2025,1500
+DC-1017,OpenAI compute partner CA Facility 18,Oracle,CA,California,35.664,-120.01,Active opposition,0.98,6/15/2024,2/24/2026,80
+DC-1018,xAI AZ Site 19,QTS,AZ,Arizona,34.285,-111.074,Completed,1.24,5/8/2024,3/14/2026,1500
+DC-1019,Oracle IA Site 20,Stargate JV,IA,Iowa,41.113,-92.551,Delayed,1.79,5/18/2024,6/7/2025,80
+DC-1020,Equinix OR Hub 21,Stargate JV,OR,Oregon,44.018,-121.603,Blocked,1.14,1/14/2024,2/3/2026,1500
+DC-1021,AWS ME Facility 22,Equinix,ME,Maine,44.698,-68.51,Blocked,1.27,9/8/2024,9/17/2025,200
+DC-1022,Digital Realty IA Facility 23,QTS,IA,Iowa,42.016,-93.947,Active opposition,0.94,10/19/2024,10/18/2025,120
+DC-1023,Stargate JV ME Facility 24,Anthropic compute partner,ME,Maine,45.917,-68.817,Active opposition,0.38,12/27/2024,11/6/2025,50
+DC-1024,Equinix TX Facility 25,Microsoft,TX,Texas,32.197,-99.87,Delayed,1.21,12/16/2023,3/14/2026,120
+DC-1025,AWS IL Facility 26,Digital Realty,IL,Illinois,41.144,-90.426,Completed,7.65,3/8/2024,9/5/2025,80
+DC-1026,QTS TX Facility 27,Anthropic compute partner,TX,Texas,32.076,-99.833,Delayed,0.87,9/15/2024,5/13/2025,300
+DC-1027,Meta IA Hub 28,Oracle,IA,Iowa,41.553,-93.172,Completed,4.66,1/6/2025,9/11/2025,750
+DC-1028,Digital Realty MI Facility 29,Google,MI,Michigan,44.109,-83.947,Delayed,2.8,7/25/2024,1/22/2026,80
+DC-1029,AWS MI Facility 30,Microsoft,MI,Michigan,44.669,-84.91,Completed,2.8,7/30/2024,4/22/2026,750
+DC-1030,Google IL Site 31,OpenAI compute partner,IL,Illinois,40.347,-89.597,Active opposition,1,7/19/2024,4/1/2026,200
+DC-1031,Microsoft IL Facility 32,Meta,IL,Illinois,40.477,-89.649,Cancelled,0.76,2/18/2025,10/6/2025,50
+DC-1032,Microsoft CA Facility 33,QTS,CA,California,37.034,-118.595,Delayed,2.77,3/15/2024,11/21/2025,50
+DC-1033,OpenAI compute partner OH Facility 34,Digital Realty,OH,Ohio,41.135,-83.543,Completed,11.9,7/8/2024,7/2/2025,1500
+DC-1034,Meta WI Site 35,OpenAI compute partner,WI,Wisconsin,43.952,-88.734,Completed,10.99,10/21/2024,12/15/2025,200
+DC-1035,CoreWeave IA Campus 36,Meta,IA,Iowa,42.797,-93.136,Completed,0.74,12/15/2024,10/11/2025,200
+DC-1036,Equinix GA Campus 37,Vantage,GA,Georgia,33.219,-84.707,Delayed,2.09,12/8/2023,2/24/2026,750
+DC-1037,OpenAI compute partner MO Facility 38,AWS,MO,Missouri,37.796,-92.63,Cancelled,5.69,7/22/2024,8/21/2025,1000
+DC-1038,Stargate JV MI Campus 39,xAI,MI,Michigan,44.807,-84.506,Blocked,2.68,4/7/2024,11/18/2025,750
+DC-1039,AWS NC Campus 40,OpenAI compute partner,NC,North Carolina,34.645,-80.52,Blocked,0.53,2/21/2025,12/2/2025,1500
+DC-1040,Meta MO Facility 41,Meta,MO,Missouri,37.573,-93.594,Blocked,3.16,7/3/2024,3/15/2026,80
+DC-1041,AWS OR Campus 42,Stargate JV,OR,Oregon,43.895,-121.231,Cancelled,7.82,2/17/2025,7/23/2025,300
+DC-1042,Stargate JV TN Campus 43,Digital Realty,TN,Tennessee,35.39,-86.055,Cancelled,6.14,5/17/2024,4/16/2026,50
+DC-1043,QTS IN Site 44,Equinix,IN,Indiana,40.185,-87.493,Delayed,1.03,12/14/2024,11/2/2025,750
+DC-1044,Google PA Facility 45,Vantage,PA,Pennsylvania,41.896,-77.89,Blocked,5.42,11/10/2023,9/15/2025,80
+DC-1045,Google NC Hub 46,Google,NC,North Carolina,34.832,-79.906,Delayed,0.73,10/10/2024,8/17/2025,300
+DC-1046,OpenAI compute partner PA Campus 47,xAI,PA,Pennsylvania,41.844,-78.443,Cancelled,1.98,10/3/2024,1/7/2026,200
+DC-1047,OpenAI compute partner WA Hub 48,AWS,WA,Washington,46.819,-120.155,Cancelled,2.06,10/25/2024,4/25/2026,200
+DC-1048,Digital Realty OR Hub 49,xAI,OR,Oregon,43.447,-119.771,Blocked,0.97,1/1/2024,2/26/2026,200
+DC-1049,QTS MO Site 50,xAI,MO,Missouri,37.438,-93.758,Delayed,1.55,12/12/2023,7/4/2025,50
+DC-1050,xAI CA Campus 51,Meta,CA,California,36.636,-119.878,Cancelled,0.98,12/16/2024,1/7/2026,300
+DC-1051,AWS WA Site 52,AWS,WA,Washington,46.255,-119.607,Blocked,2.58,5/15/2024,12/13/2025,50
+DC-1052,Anthropic compute partner OH Site 53,Equinix,OH,Ohio,41.643,-83.577,Cancelled,0.45,5/2/2024,5/2/2025,1000
+DC-1053,QTS WA Facility 54,Anthropic compute partner,WA,Washington,46.764,-121.052,Delayed,4.17,1/3/2025,2/26/2026,1500
+DC-1054,OpenAI compute partner GA Campus 55,OpenAI compute partner,GA,Georgia,33.825,-82.42,Delayed,1.33,3/15/2024,9/25/2025,300
+DC-1055,Microsoft IA Campus 56,Digital Realty,IA,Iowa,42.001,-93.219,Active opposition,0.36,3/23/2024,6/16/2025,300
+DC-1056,OpenAI compute partner IL Hub 57,Anthropic compute partner,IL,Illinois,39.912,-88.545,Cancelled,1.36,9/13/2024,6/16/2025,500
+DC-1057,AWS IL Hub 58,xAI,IL,Illinois,39.489,-88.419,Active opposition,2.89,2/1/2024,10/9/2025,750
+DC-1058,Microsoft VA Hub 59,CoreWeave,VA,Virginia,38.473,-78.372,Completed,1.38,12/25/2024,5/27/2025,300
+DC-1059,Microsoft CA Campus 60,OpenAI compute partner,CA,California,35.564,-117.981,Cancelled,1.48,1/1/2025,6/17/2025,120
+DC-1060,CoreWeave NE Facility 61,Vantage,NE,Nebraska,41.527,-100.38,Cancelled,2.96,1/26/2025,3/3/2026,300
+DC-1061,OpenAI compute partner IN Facility 62,OpenAI compute partner,IN,Indiana,39.22,-85.337,Active opposition,1.01,5/31/2024,4/3/2026,1000
+DC-1062,Oracle ME Hub 63,Equinix,ME,Maine,46.089,-69.368,Delayed,2.74,7/3/2024,11/27/2025,750
+DC-1063,OpenAI compute partner GA Campus 64,Equinix,GA,Georgia,32.586,-84.789,Delayed,2.18,12/19/2024,1/25/2026,750
+DC-1064,Vantage GA Site 65,Google,GA,Georgia,31.324,-82.555,Completed,2.25,4/16/2024,4/11/2026,1000
+DC-1065,Equinix TX Campus 66,OpenAI compute partner,TX,Texas,31.352,-99.796,Completed,8.63,12/7/2024,3/21/2026,300
+DC-1066,Meta TX Facility 67,xAI,TX,Texas,30.473,-100.332,Completed,1.86,4/24/2024,8/1/2025,750
+DC-1067,AWS WA Facility 68,xAI,WA,Washington,47.393,-120.151,Cancelled,5.3,7/19/2024,12/25/2025,500
+DC-1068,Anthropic compute partner NE Hub 69,Stargate JV,NE,Nebraska,41.917,-99.927,Completed,2.69,10/2/2024,8/30/2025,300
+DC-1069,Digital Realty TN Facility 70,Stargate JV,TN,Tennessee,35.023,-86.502,Blocked,2.49,1/17/2024,9/24/2025,500
+DC-1070,Oracle OR Hub 71,Digital Realty,OR,Oregon,44.363,-119.967,Blocked,12.4,7/20/2024,3/27/2026,50
+DC-1071,CoreWeave GA Hub 72,Vantage,GA,Georgia,31.37,-84.015,Cancelled,11.78,12/8/2024,1/27/2026,300
+DC-1072,Vantage CA Site 73,Vantage,CA,California,38.102,-120.015,Completed,5.34,1/16/2024,8/24/2025,1500
+DC-1073,xAI TN Facility 74,OpenAI compute partner,TN,Tennessee,34.242,-86.59,Delayed,6.36,2/18/2025,11/7/2025,1500
+DC-1074,AWS WI Site 75,xAI,WI,Wisconsin,43.664,-90.81,Delayed,0.88,1/12/2025,5/20/2025,200
+DC-1075,QTS GA Campus 76,Vantage,GA,Georgia,32.266,-83.787,Completed,5.7,6/25/2024,11/29/2025,750
+DC-1076,QTS IA Hub 77,Oracle,IA,Iowa,40.598,-93.588,Completed,2.9,8/11/2024,2/3/2026,300
+DC-1077,Microsoft OH Facility 78,Digital Realty,OH,Ohio,41.647,-81.727,Blocked,0.36,5/17/2024,10/18/2025,200
+DC-1078,Meta ME Hub 79,Digital Realty,ME,Maine,44.421,-69.852,Blocked,0.91,12/3/2024,7/14/2025,80
+DC-1079,CoreWeave VA Campus 80,Equinix,VA,Virginia,36.895,-78.925,Active opposition,0.85,1/29/2025,12/2/2025,1000
+DC-1080,AWS MO Site 81,QTS,MO,Missouri,38.44,-93.473,Cancelled,3.22,2/15/2025,1/22/2026,50
+DC-1081,AWS TN Hub 82,Anthropic compute partner,TN,Tennessee,35.479,-87.876,Completed,0.8,5/1/2024,7/4/2025,1500
+DC-1082,Anthropic compute partner PA Site 83,Microsoft,PA,Pennsylvania,40.816,-78.402,Delayed,6.25,8/3/2024,8/19/2025,500
+DC-1083,xAI TN Campus 84,xAI,TN,Tennessee,35.448,-87.915,Completed,9.07,7/24/2024,6/4/2025,80
+DC-1084,Digital Realty MO Site 85,Vantage,MO,Missouri,39.335,-92.131,Active opposition,2.12,11/20/2023,4/6/2026,50
+DC-1085,Google WI Campus 86,Digital Realty,WI,Wisconsin,43.937,-90.689,Completed,1.31,10/11/2024,2/9/2026,200
+DC-1086,Oracle ME Facility 87,AWS,ME,Maine,46.724,-68.045,Completed,3.13,3/8/2024,9/14/2025,300
+DC-1087,Microsoft MO Site 88,Anthropic compute partner,MO,Missouri,36.918,-91.19,Completed,0.7,7/13/2024,1/27/2026,500
+DC-1088,xAI NE Hub 89,OpenAI compute partner,NE,Nebraska,42.165,-98.869,Blocked,1.17,3/29/2024,4/11/2026,750
+DC-1089,QTS NC Hub 90,Oracle,NC,North Carolina,35.343,-80.653,Cancelled,1.69,11/10/2024,1/25/2026,750
+DC-1090,Meta TX Facility 91,Anthropic compute partner,TX,Texas,29.523,-99.596,Completed,0.45,6/3/2024,12/7/2025,200
+DC-1091,Anthropic compute partner MO Site 92,AWS,MO,Missouri,37.116,-91.215,Cancelled,1.04,1/3/2025,2/18/2026,750
+DC-1092,Stargate JV MI Site 93,CoreWeave,MI,Michigan,43.316,-84.057,Blocked,0.62,1/21/2025,12/10/2025,750
+DC-1093,Equinix MI Facility 94,Microsoft,MI,Michigan,43.465,-84.563,Completed,5.65,1/9/2025,10/27/2025,120
+DC-1094,OpenAI compute partner IL Hub 95,Vantage,IL,Illinois,40.307,-88.219,Delayed,6.86,4/15/2024,2/21/2026,500
+DC-1095,Oracle AZ Hub 96,Vantage,AZ,Arizona,33.907,-111.206,Blocked,2.18,10/7/2024,5/20/2025,80
+DC-1096,QTS AZ Facility 97,Google,AZ,Arizona,34.345,-111.579,Active opposition,2.11,4/27/2024,2/17/2026,1000
+DC-1097,OpenAI compute partner TX Site 98,CoreWeave,TX,Texas,30.852,-98.067,Cancelled,0.89,6/8/2024,4/28/2026,120
+DC-1098,QTS NE Site 99,AWS,NE,Nebraska,41.162,-98.877,Delayed,1.1,10/24/2024,2/10/2026,120
+DC-1099,AWS MS Site 100,QTS,MS,Mississippi,33.191,-88.35,Delayed,6.31,1/22/2024,6/13/2025,500
+DC-1100,Microsoft PA Facility 101,Meta,PA,Pennsylvania,39.28,-76.689,Completed,1.04,12/13/2024,1/4/2026,80
+DC-1101,Anthropic compute partner OH Facility 102,Meta,OH,Ohio,40.323,-82.581,Delayed,2.05,11/30/2024,3/2/2026,120
+DC-1102,Microsoft TX Hub 103,Digital Realty,TX,Texas,30.733,-98.471,Active opposition,1.89,1/26/2024,1/29/2026,1000
+DC-1103,Vantage OR Facility 104,Digital Realty,OR,Oregon,43.604,-119.159,Completed,1.92,4/27/2024,7/22/2025,120
+DC-1104,AWS TX Site 105,CoreWeave,TX,Texas,31.424,-97.878,Completed,0.69,12/17/2024,7/22/2025,750
+DC-1105,Google WA Facility 106,Oracle,WA,Washington,48.35,-119.246,Blocked,1.83,9/20/2024,6/11/2025,80
+DC-1106,Stargate JV MI Campus 107,xAI,MI,Michigan,45.174,-86.487,Completed,6.48,2/21/2025,12/16/2025,300
+DC-1107,QTS GA Site 108,xAI,GA,Georgia,32.746,-82.718,Blocked,0.67,1/5/2025,12/1/2025,1000
+DC-festus-mo,"Festus, MO Hyperscale Campus",Confidential,MO,Missouri,38.22,-90.395,Cancelled,6,6/15/2025,11/8/2025,750
+DC-oracle-mi,Oracle Ann Arbor Campus,Oracle,MI,Michigan,42.281,-83.743,Delayed,4.2,4/10/2025,2/21/2026,600
+DC-xai-memphis,xAI Colossus Phase II,xAI,TN,Tennessee,35.149,-90.049,Active opposition,3.5,2/1/2025,4/30/2026,1000
+DC-indy,Indianapolis Hyperscale,Confidential,IN,Indiana,39.768,-86.158,Delayed,2.1,9/12/2025,3/19/2026,400
